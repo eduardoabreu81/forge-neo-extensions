@@ -140,6 +140,7 @@ NEO_ADDITIONS = {
     "eduardoabreu81/forge-neo-int4-w4a8": ("INT4 W4A8 for Forge Neo", ["models", "script"]),
     "eduardoabreu81/forge-neo-turing-fp16": ("Turing FP16 for Forge Neo", ["models", "script"]),
     "eduardoabreu81/forge-neo-theme": ("Forge Neo Theme", ["UI related"]),
+    "AMGarkin/sd-webui-forge-neo-model-converter": ("Forge Neo Model Converter", ["models"]),
 }
 
 

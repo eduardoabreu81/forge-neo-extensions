@@ -7324,6 +7324,22 @@
    "created_at": "2026-07-17T00:00:00Z",
    "commit_time": "2026-11-17T00:00:00Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Neo Model Converter",
+   "url": "https://github.com/AMGarkin/sd-webui-forge-neo-model-converter",
+   "description": "Converts diffusion models and text encoders into smaller .safetensors files (FP8, INT8, INT8/INT4 ConvRot, W4A8, W6A8, NVFP4, MXFP8), from local files or Hugging Face shards, with optional scale search and learned rounding",
+   "added": "2026-11-24",
+   "tags": [
+    "forge-neo",
+    "models"
+   ],
+   "full_name": "AMGarkin/sd-webui-forge-neo-model-converter",
+   "github_description": "Convert and quantize diffusion models for ComfyUI through a Forge Neo extension.",
+   "stars": 0,
+   "created_at": "2026-11-16T00:00:00Z",
+   "commit_time": "2026-11-24T00:00:00Z",
+   "default_branch": "main"
   }
  ]
 }
