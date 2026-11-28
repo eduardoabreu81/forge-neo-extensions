@@ -7356,6 +7356,92 @@
    "created_at": "2026-11-25T00:00:00Z",
    "commit_time": "2026-11-25T00:00:00Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Guyanonymous' Prompt Studio",
+   "url": "https://github.com/Guyanonymous-x/guyanonymous_prompt_studio_sdwebui_extension",
+   "description": "Wildcard prompts with Guyanonymous' Prompt Studio: a panel that resolves Studio templates per image seed, plus a tab that runs the full Studio app on the WebUI's wildcard folders",
+   "added": "2026-11-27",
+   "tags": [
+    "forge-neo",
+    "prompting",
+    "tab"
+   ],
+   "full_name": "Guyanonymous-x/guyanonymous_prompt_studio_sdwebui_extension",
+   "github_description": "",
+   "stars": 0,
+   "created_at": "2026-11-26T00:00:00Z",
+   "commit_time": "2026-11-26T00:00:00Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Image to Prompt",
+   "url": "https://github.com/Guyanonymous-x/Guyanonymous-Forge-Neo-Image-to-Prompt",
+   "description": "Forge Neo extension: turn pictures back into prompts with the Qwen 3.5 text encoder of MOSS-Image (write, rank wordings, find missing words, API)",
+   "added": "2026-11-27",
+   "tags": [
+    "forge-neo",
+    "tab",
+    "prompting",
+    "query"
+   ],
+   "full_name": "Guyanonymous-x/Guyanonymous-Forge-Neo-Image-to-Prompt",
+   "github_description": "Forge Neo extension: turn pictures back into prompts with the Qwen 3.5 text encoder of MOSS-Image (write, rank wordings, find missing words, API)",
+   "stars": 0,
+   "created_at": "2026-11-20T00:00:00Z",
+   "commit_time": "2026-11-20T00:00:00Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Prompt Comment Inserter",
+   "url": "https://github.com/Guyanonymous-x/Guyanonymous-sd-webui-and-Forge-Neo-Metadata-Prompt-Comment-Inserter",
+   "description": "Adds your own # comment lines (a credit, note or link) to the prompt saved in each image's metadata, without changing what is generated",
+   "added": "2026-11-27",
+   "tags": [
+    "forge-neo",
+    "script",
+    "prompting"
+   ],
+   "full_name": "Guyanonymous-x/Guyanonymous-sd-webui-and-Forge-Neo-Metadata-Prompt-Comment-Inserter",
+   "github_description": "",
+   "stars": 0,
+   "created_at": "2026-11-06T00:00:00Z",
+   "commit_time": "2026-11-06T00:00:00Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Prompt Under Preview",
+   "url": "https://github.com/Guyanonymous-x/Guyanonymous_sd_webui_PromptPreview",
+   "description": "Shows the exact prompt of the image being generated right now in a box under the live preview, with an \"Image 3 of 8\" label",
+   "added": "2026-11-27",
+   "tags": [
+    "forge-neo",
+    "UI related"
+   ],
+   "full_name": "Guyanonymous-x/Guyanonymous_sd_webui_PromptPreview",
+   "github_description": "",
+   "stars": 0,
+   "created_at": "2026-11-11T00:00:00Z",
+   "commit_time": "2026-11-11T00:00:00Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Neo Image Tagger",
+   "url": "https://github.com/ukr8b3g-cmyk/Forge-Neo-Image-Tagger",
+   "description": "Image tagging and prompt creation for Forge Neo with WD, PixAI, LM Studio and manga OCR.",
+   "added": "2026-11-27",
+   "tags": [
+    "forge-neo",
+    "tab",
+    "prompting",
+    "query"
+   ],
+   "full_name": "ukr8b3g-cmyk/Forge-Neo-Image-Tagger",
+   "github_description": "Image tagging and prompt creation for Forge Neo with WD, PixAI, LM Studio and manga OCR.",
+   "stars": 1,
+   "created_at": "2026-11-27T00:00:00Z",
+   "commit_time": "2026-11-27T00:00:00Z",
+   "default_branch": "main"
   }
  ]
 }
