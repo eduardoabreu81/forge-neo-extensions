@@ -7477,6 +7477,38 @@
    "created_at": "2026-11-28T00:00:00Z",
    "commit_time": "2026-11-28T00:00:00Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Size-n-Side",
+   "url": "https://github.com/CjBloodZ/sd-webui-aspect-ratio-size-n-side",
+   "description": "Aspect ratio and resolution manager: one-click 1-5 MP presets snapped to 64, a Target MP control that keeps the ratio, swap, undo, 10 saved presets and Match Image Ratio in img2img",
+   "added": "2026-12-02",
+   "tags": [
+    "forge-neo",
+    "UI related"
+   ],
+   "full_name": "CjBloodZ/sd-webui-aspect-ratio-size-n-side",
+   "github_description": "Size-n-Side — Aspect Ratio & Resolution Manager",
+   "stars": 2,
+   "created_at": "2026-11-25T00:00:00Z",
+   "commit_time": "2026-11-28T00:00:00Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Creative Prompt Enhancer",
+   "url": "https://github.com/CjBloodZ/sd-webui-creative-prompt-enhancer",
+   "description": "Turns a short prompt (English or Russian) into a detailed one with Phi-4 (14B, 4-bit, downloaded on first use) or with the text encoder of the loaded Krea 2, Qwen 2.1 or MOSS-Image preset",
+   "added": "2026-12-02",
+   "tags": [
+    "forge-neo",
+    "prompting"
+   ],
+   "full_name": "CjBloodZ/sd-webui-creative-prompt-enhancer",
+   "github_description": "Creative prompt & Omni DiT latent enhancer (Phi-4, Krea 2, MOSS, Qwen) for SD WebUI Forge NEO | Креативное улучшение промптов и генерации",
+   "stars": 3,
+   "created_at": "2026-10-31T00:00:00Z",
+   "commit_time": "2026-11-28T00:00:00Z",
+   "default_branch": "main"
   }
  ]
 }

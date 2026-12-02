@@ -149,6 +149,8 @@ NEO_ADDITIONS = {
     "ukr8b3g-cmyk/Forge-Neo-Image-Tagger": ("Forge Neo Image Tagger", ["tab", "prompting", "query"]),
     "ukr8b3g-cmyk/Forge-Neo-Civitai-Model-Info": ("Civitai Model Info", ["tab", "models", "online"]),
     "CjBloodZ/sd-forge-kandinsky-sr": ("Kandinsky SR", ["manipulations", "extras"]),
+    "CjBloodZ/sd-webui-aspect-ratio-size-n-side": ("Size-n-Side", ["UI related"]),
+    "CjBloodZ/sd-webui-creative-prompt-enhancer": ("Creative Prompt Enhancer", ["prompting"]),
 }
 
 
