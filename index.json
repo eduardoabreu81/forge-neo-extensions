@@ -7442,6 +7442,24 @@
    "created_at": "2026-11-27T00:00:00Z",
    "commit_time": "2026-11-27T00:00:00Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Civitai Model Info",
+   "url": "https://github.com/ukr8b3g-cmyk/Forge-Neo-Civitai-Model-Info",
+   "description": "Browse and download models, manage local galleries, and reuse generation data in Forge Neo.",
+   "added": "2026-12-02",
+   "tags": [
+    "forge-neo",
+    "tab",
+    "models",
+    "online"
+   ],
+   "full_name": "ukr8b3g-cmyk/Forge-Neo-Civitai-Model-Info",
+   "github_description": "Browse and download models, manage local galleries, and reuse generation data in Forge Neo.",
+   "stars": 1,
+   "created_at": "2026-12-01T00:00:00Z",
+   "commit_time": "2026-12-01T00:00:00Z",
+   "default_branch": "main"
   }
  ]
 }
