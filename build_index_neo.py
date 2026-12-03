@@ -152,6 +152,9 @@ NEO_ADDITIONS = {
     "CjBloodZ/sd-webui-aspect-ratio-size-n-side": ("Size-n-Side", ["UI related"]),
     "CjBloodZ/sd-webui-creative-prompt-enhancer": ("Creative Prompt Enhancer", ["prompting"]),
     "eduardoabreu81/sd-pose-3d-neo": ("Pose 3D", ["manipulations"]),
+    "eduardoabreu81/ming-image-forge-neo": ("Ming-Image for Forge Neo", ["models"]),
+    "eduardoabreu81/sensenova-forge-neo": ("SenseNova-U1.6 for Forge Neo", ["models"]),
+    "eduardoabreu81/sd-character-finder": ("Character Finder", ["prompting", "tab"]),
 }
 
 

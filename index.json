@@ -7525,6 +7525,55 @@
    "created_at": "2026-12-03T00:00:00Z",
    "commit_time": "2026-12-03T00:00:00Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Ming-Image for Forge Neo",
+   "url": "https://github.com/eduardoabreu81/ming-image-forge-neo",
+   "description": "Ming-Image for Stable Diffusion WebUI Forge Neo: layout JSON prompts with exact colors, editing by reference, RGBA transparency and layer decomposition, with bf16, int8 and w4a8 files",
+   "added": "2026-12-03",
+   "tags": [
+    "forge-neo",
+    "models"
+   ],
+   "full_name": "eduardoabreu81/ming-image-forge-neo",
+   "github_description": "Ming-Image for Stable Diffusion WebUI Forge Neo: layout JSON prompts with exact colors, editing by reference, RGBA transparency and layer decomposition, with bf16, int8 and w4a8 files",
+   "stars": 1,
+   "created_at": "2026-11-29T00:00:00Z",
+   "commit_time": "2026-11-29T00:00:00Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 SenseNova-U1.6 for Forge Neo",
+   "url": "https://github.com/eduardoabreu81/sensenova-forge-neo",
+   "description": "SenseNova-U1.6 for Stable Diffusion WebUI Forge Neo: the 8B MoT pixel-space model natively, with editing by reference pictures, think mode, turbo LoRAs and int8, FP8 and GGUF checkpoints",
+   "added": "2026-12-03",
+   "tags": [
+    "forge-neo",
+    "models"
+   ],
+   "full_name": "eduardoabreu81/sensenova-forge-neo",
+   "github_description": "SenseNova-U1.6 for Stable Diffusion WebUI Forge Neo: the 8B MoT pixel-space model natively, with editing by reference pictures, think mode, turbo LoRAs and int8, FP8 and GGUF checkpoints",
+   "stars": 1,
+   "created_at": "2026-11-29T00:00:00Z",
+   "commit_time": "2026-11-29T00:00:00Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Character Finder",
+   "url": "https://github.com/eduardoabreu81/sd-character-finder",
+   "description": "Browse 39,000 anime characters and 19,800 artist styles from Danbooru, e621 and AnimaDex offline, with pictures, and send their tags to your prompt in one click",
+   "added": "2026-12-03",
+   "tags": [
+    "forge-neo",
+    "prompting",
+    "tab"
+   ],
+   "full_name": "eduardoabreu81/sd-character-finder",
+   "github_description": "🔍 A Stable Diffusion WebUI (A1111/Forge) extension to browse 20,000+ Danbooru characters offline and easily send their tags directly to your prompt.",
+   "stars": 19,
+   "created_at": "2026-03-12T00:00:00Z",
+   "commit_time": "2026-11-16T00:00:00Z",
+   "default_branch": "main"
   }
  ]
 }
