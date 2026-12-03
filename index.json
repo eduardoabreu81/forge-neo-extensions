@@ -7509,6 +7509,22 @@
    "created_at": "2026-10-31T00:00:00Z",
    "commit_time": "2026-11-28T00:00:00Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Pose 3D",
+   "url": "https://github.com/eduardoabreu81/sd-pose-3d-neo",
+   "description": "Pose up to 4 MakeHuman figures in 3D and send them to ControlNet in one click: Anima's 3D pose model (downloaded on the first start), OpenPose, depth or a mask, with the pose and the camera written into the prompt, one sentence per figure",
+   "added": "2026-12-03",
+   "tags": [
+    "forge-neo",
+    "manipulations"
+   ],
+   "full_name": "eduardoabreu81/sd-pose-3d-neo",
+   "github_description": "3D pose editor for Forge Neo: pose up to 4 MakeHuman figures and send them to ControlNet - Anima's 3D pose, OpenPose, depth or a mask - with the pose written into the prompt",
+   "stars": 0,
+   "created_at": "2026-12-03T00:00:00Z",
+   "commit_time": "2026-12-03T00:00:00Z",
+   "default_branch": "main"
   }
  ]
 }

@@ -151,6 +151,7 @@ NEO_ADDITIONS = {
     "CjBloodZ/sd-forge-kandinsky-sr": ("Kandinsky SR", ["manipulations", "extras"]),
     "CjBloodZ/sd-webui-aspect-ratio-size-n-side": ("Size-n-Side", ["UI related"]),
     "CjBloodZ/sd-webui-creative-prompt-enhancer": ("Creative Prompt Enhancer", ["prompting"]),
+    "eduardoabreu81/sd-pose-3d-neo": ("Pose 3D", ["manipulations"]),
 }
 
 
