@@ -7574,6 +7574,22 @@
    "created_at": "2026-03-12T00:00:00Z",
    "commit_time": "2026-11-16T00:00:00Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Ollama Guard",
+   "url": "https://github.com/Eyn-C/sd-forge-ollama-guard",
+   "description": "Frees the VRAM and system RAM held by Ollama before every Forge Neo generation: idle models are unloaded through Ollama's API, and a model still generating has its runner stopped",
+   "added": "2026-12-04",
+   "tags": [
+    "forge-neo",
+    "script"
+   ],
+   "full_name": "Eyn-C/sd-forge-ollama-guard",
+   "github_description": "Frees the VRAM and system RAM held by Ollama before​ every Forge Neo generation, so the two never fight over the GPU.",
+   "stars": 0,
+   "created_at": "2026-12-04T00:00:00Z",
+   "commit_time": "2026-12-04T00:00:00Z",
+   "default_branch": "main"
   }
  ]
 }
