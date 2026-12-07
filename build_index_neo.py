@@ -154,8 +154,16 @@ NEO_ADDITIONS = {
     "eduardoabreu81/sd-pose-3d-neo": ("Pose 3D", ["manipulations"]),
     "eduardoabreu81/ming-image-forge-neo": ("Ming-Image for Forge Neo", ["models"]),
     "eduardoabreu81/sensenova-forge-neo": ("SenseNova-U1.6 for Forge Neo", ["models"]),
-    "Eyn-C/sd-forge-ollama-guard": ("Ollama Guard", ["script"]),
+    "Eyn-C/sd-forge-llama-killer": ("Llama Killer", ["script"]),
     "eduardoabreu81/sd-character-finder": ("Character Finder", ["prompting", "tab"]),
+}
+
+
+NEO_DESCRIPTION_OVERRIDES = {
+    "Eyn-C/sd-forge-llama-killer": (
+        "Frees VRAM and system RAM held by Ollama and local llama.cpp servers before Forge Neo generation. "
+        "Tries to unload models first, but can stop busy runners or standalone servers."
+    ),
 }
 
 
@@ -239,7 +247,7 @@ def main():
         # the additions TSV stores .name in col 1 (no owner) — the key IS the canonical owner/repo
         _, arch, pushed, stars, created, branch, gh_desc = info[1:8]
         full = repo
-        desc = gh_desc if len(gh_desc) >= 20 else name
+        desc = NEO_DESCRIPTION_OVERRIDES.get(repo, gh_desc if len(gh_desc) >= 20 else name)
         extensions.append({
             "name": f"\U0001F7E2 {name}",
             "url": canonical,
