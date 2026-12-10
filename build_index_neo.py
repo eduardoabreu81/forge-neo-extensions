@@ -156,6 +156,7 @@ NEO_ADDITIONS = {
     "eduardoabreu81/sensenova-forge-neo": ("SenseNova-U1.6 for Forge Neo", ["models"]),
     "Eyn-C/sd-forge-llama-killer": ("Llama Killer", ["script"]),
     "eduardoabreu81/sd-character-finder": ("Character Finder", ["prompting", "tab"]),
+    "eduardoabreu81/ideogram-forge-neo": ("Ideogram for Forge Neo", ["models"]),
 }
 
 

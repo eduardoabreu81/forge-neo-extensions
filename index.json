@@ -7590,6 +7590,22 @@
    "created_at": "2026-12-04T00:00:00Z",
    "commit_time": "2026-12-04T00:00:00Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Ideogram for Forge Neo",
+   "url": "https://github.com/eduardoabreu81/ideogram-forge-neo",
+   "description": "Ideogram 4 and Ideogram 4.6 dev for Stable Diffusion WebUI Forge Neo: sharp text, JSON layouts with boxes, edits from a sentence with Snapback, local Magic Prompt, Ideogram's own guidance and LoRAs per box, with INT8, GGUF and W4A8 files",
+   "added": "2026-12-10",
+   "tags": [
+    "forge-neo",
+    "models"
+   ],
+   "full_name": "eduardoabreu81/ideogram-forge-neo",
+   "github_description": "Ideogram 4 and 4.6 dev for Stable Diffusion WebUI Forge Neo: native DiT, Ideogram's guidance, edits with references, local Magic Prompt, JSON captions and LoRAs per box",
+   "stars": 0,
+   "created_at": "2026-12-09T00:00:00Z",
+   "commit_time": "2026-12-10T00:00:00Z",
+   "default_branch": "main"
   }
  ]
 }
