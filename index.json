@@ -7606,6 +7606,22 @@
    "created_at": "2026-12-09T00:00:00Z",
    "commit_time": "2026-12-10T00:00:00Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Extra Networks Advanced",
+   "url": "https://github.com/eduardoabreu81/extra-networks-adv-neo",
+   "description": "A precise search for the Extra Networks tabs of Forge Neo: finds LoRAs by their Civitai name and trigger words even when the file is called 1.safetensors, filters by folder (add or exclude folders) and by base model, with exact words, exclusions and OR. Turns on and off without a reload",
+   "added": "2026-12-11",
+   "tags": [
+    "forge-neo",
+    "UI related"
+   ],
+   "full_name": "eduardoabreu81/extra-networks-adv-neo",
+   "github_description": "Precise Extra Networks search for Forge Neo: find LoRAs by Civitai name and trigger words, real folder filter, base model chips",
+   "stars": 0,
+   "created_at": "2026-12-11T04:44:15Z",
+   "commit_time": "2026-12-11T04:46:33Z",
+   "default_branch": "main"
   }
  ]
 }

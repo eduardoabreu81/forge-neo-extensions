@@ -157,6 +157,7 @@ NEO_ADDITIONS = {
     "Eyn-C/sd-forge-llama-killer": ("Llama Killer", ["script"]),
     "eduardoabreu81/sd-character-finder": ("Character Finder", ["prompting", "tab"]),
     "eduardoabreu81/ideogram-forge-neo": ("Ideogram for Forge Neo", ["models"]),
+    "eduardoabreu81/extra-networks-adv-neo": ("Extra Networks Advanced", ["UI related"]),
 }
 
 

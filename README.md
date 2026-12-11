@@ -4,8 +4,8 @@
 
 [![Forge Neo](https://img.shields.io/badge/Forge-Neo-blue)](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)
 [![Default index](https://img.shields.io/badge/Forge_Neo-default_index-success)](https://github.com/Haoming02/sd-webui-forge-classic/commit/e67193d9)
-[![Entries](https://img.shields.io/badge/Entries-456-brightgreen)](index.json)
-[![Forge Neo tagged](https://img.shields.io/badge/Forge_Neo_tagged-138-informational)](index.json)
+[![Entries](https://img.shields.io/badge/Entries-457-brightgreen)](index.json)
+[![Forge Neo tagged](https://img.shields.io/badge/Forge_Neo_tagged-139-informational)](index.json)
 
 > **The default extension index of [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**
 
@@ -50,11 +50,11 @@ Made an extension that runs on Forge Neo, or found one missing? [Open an issue](
 
 ## The Forge Neo list
 
-All 138 Forge Neo extensions, with what each one does, are on the **[wiki](https://github.com/eduardoabreu81/forge-neo-extensions/wiki)**, sorted by topic:
+All 139 Forge Neo extensions, with what each one does, are on the **[wiki](https://github.com/eduardoabreu81/forge-neo-extensions/wiki)**, sorted by topic:
 
 | Topic | Extensions |
 | --- | :---: |
-| 🛠️ [Workflow & Interface](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Workflow-and-Interface) | 28 |
+| 🛠️ [Workflow & Interface](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Workflow-and-Interface) | 29 |
 | ✍️ [Prompting](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Prompting) | 28 |
 | 🎲 [Sampling & Guidance](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Sampling-and-Guidance) | 16 |
 | 📦 [Models: Merge, Convert & Download](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Models-Merge-Convert-and-Download) | 14 |
