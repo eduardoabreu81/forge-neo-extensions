@@ -6326,15 +6326,16 @@
   {
    "name": "🟢 State Manager Neo",
    "url": "https://github.com/eduardoabreu81/sd-webui-state-manager-neo",
-   "description": "A State Manager to handle Configs in Stable Diffusion WebUI Forge NEO",
+   "description": "Save your full txt2img/img2img setup in Forge Neo and reForge and bring it back in one click: named configs, version history, partial apply and Undo.",
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
+    "reforge",
     "UI related",
     "script"
    ],
    "full_name": "eduardoabreu81/sd-webui-state-manager-neo",
-   "github_description": "A State Manager to handle Configs in Stable Diffusion WebUI Forge NEO",
+   "github_description": "Save your full txt2img/img2img setup in Forge Neo and reForge and bring it back in one click: named configs, version history, partial apply and Undo.",
    "stars": 8,
    "created_at": "2026-04-01T00:00:00Z",
    "commit_time": "2026-10-01T00:00:00Z",
