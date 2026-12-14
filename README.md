@@ -6,7 +6,7 @@
 [![Default index](https://img.shields.io/badge/Forge_Neo-default_index-success)](https://github.com/Haoming02/sd-webui-forge-classic/commit/e67193d9)
 [![Entries](https://img.shields.io/badge/Entries-459-brightgreen)](index.json)
 [![Forge Neo tagged](https://img.shields.io/badge/Forge_Neo_tagged-141-informational)](index.json)
-[![reForge tagged](https://img.shields.io/badge/reForge_tagged-19-informational)](index.json)
+[![reForge tagged](https://img.shields.io/badge/reForge_tagged-20-informational)](index.json)
 
 > **The default extension index of [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**
 
