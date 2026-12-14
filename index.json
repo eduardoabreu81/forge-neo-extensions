@@ -17,7 +17,8 @@
   "query": "extracting info from images.",
   "science": "experimentation with stable diffusion.",
   "extras": "adds new functionality to the extras tab.",
-  "forge-neo": "Made for / verified with Forge Neo (sd-webui-forge-classic)"
+  "forge-neo": "Made for / verified with Forge Neo (sd-webui-forge-classic)",
+  "reforge": "Also runs on reForge (Panchovix, Gradio 6)"
  },
  "extensions": [
   {
@@ -5623,6 +5624,7 @@
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
+    "reforge",
     "models"
    ],
    "full_name": "eduardoabreu81/qwen2.1-forge-neo",
@@ -5751,6 +5753,7 @@
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
+    "reforge",
     "prompting",
     "tab"
    ],
@@ -5768,6 +5771,7 @@
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
+    "reforge",
     "prompting"
    ],
    "full_name": "eduardoabreu81/sd-webui-tagcomplete-neo",
@@ -5784,6 +5788,7 @@
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
+    "reforge",
     "prompting"
    ],
    "full_name": "eduardoabreu81/sd-webui-prompt-studio-neo",
@@ -5996,6 +6001,7 @@
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
+    "reforge",
     "tab",
     "models",
     "online"
@@ -6257,6 +6263,7 @@
    "added": "2026-10-25",
    "tags": [
     "forge-neo",
+    "reforge",
     "editing"
    ],
    "full_name": "eduardoabreu81/krea2-edit-forge-neo",
@@ -6501,6 +6508,7 @@
    "added": "2026-10-25",
    "tags": [
     "forge-neo",
+    "reforge",
     "models"
    ],
    "full_name": "eduardoabreu81/fibo2-forge-neo",
@@ -6517,6 +6525,7 @@
    "added": "2026-10-25",
    "tags": [
     "forge-neo",
+    "reforge",
     "prompting"
    ],
    "full_name": "eduardoabreu81/sd-regional-boxes-neo",
@@ -6774,6 +6783,7 @@
    "added": "2026-10-28",
    "tags": [
     "forge-neo",
+    "reforge",
     "editing"
    ],
    "full_name": "eduardoabreu81/anima-reference-forge-neo",
@@ -7007,6 +7017,7 @@
    "added": "2026-11-18",
    "tags": [
     "forge-neo",
+    "reforge",
     "UI related"
    ],
    "full_name": "eduardoabreu81/sd-resolution-plus-neo",
@@ -7218,6 +7229,7 @@
    "added": "2026-11-20",
    "tags": [
     "forge-neo",
+    "reforge",
     "models"
    ],
    "full_name": "eduardoabreu81/flux3-image-forge-neo",
@@ -7348,6 +7360,7 @@
    "added": "2026-11-24",
    "tags": [
     "forge-neo",
+    "reforge",
     "UI related"
    ],
    "full_name": "eduardoabreu81/sd-module-folders-neo",
@@ -7517,6 +7530,7 @@
    "added": "2026-12-03",
    "tags": [
     "forge-neo",
+    "reforge",
     "manipulations"
    ],
    "full_name": "eduardoabreu81/sd-pose-3d-neo",
@@ -7614,6 +7628,7 @@
    "added": "2026-12-11",
    "tags": [
     "forge-neo",
+    "reforge",
     "UI related"
    ],
    "full_name": "eduardoabreu81/extra-networks-adv-neo",

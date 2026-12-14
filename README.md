@@ -6,6 +6,7 @@
 [![Default index](https://img.shields.io/badge/Forge_Neo-default_index-success)](https://github.com/Haoming02/sd-webui-forge-classic/commit/e67193d9)
 [![Entries](https://img.shields.io/badge/Entries-459-brightgreen)](index.json)
 [![Forge Neo tagged](https://img.shields.io/badge/Forge_Neo_tagged-141-informational)](index.json)
+[![reForge tagged](https://img.shields.io/badge/reForge_tagged-14-informational)](index.json)
 
 > **The default extension index of [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**
 
@@ -24,6 +25,8 @@ Update Forge Neo, open **Extensions → Available** and click **Load from Index*
 To list only the Neo ecosystem, tick the `forge-neo` tag and switch **Filter Type** to *show*. The **2025+** box is ticked by default, so untick it to see older extensions too:
 
 ![forge-neo filter](media/filter.png)
+
+Extensions that also run on **[reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge)** (Panchovix, Gradio 6) carry a `reforge` tag as well.
 
 > [!NOTE]
 > Extensions in this index are made by third parties. Check an extension's repository before you install it, as the note in the Available tab says.

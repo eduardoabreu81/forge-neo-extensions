@@ -31,6 +31,24 @@ NEO_COMPATIBLE_EXISTING = {
     "Coyote-A/ultimate-upscale-for-automatic1111",
 }
 
+# extensions verified on reForge (Panchovix, Gradio 6) as well: they get the reforge tag next to forge-neo
+REFORGE_COMPATIBLE = {
+    "eduardoabreu81/sd-civitai-browser-neo",
+    "eduardoabreu81/sd-pose-3d-neo",
+    "eduardoabreu81/sd-regional-boxes-neo",
+    "eduardoabreu81/sd-resolution-plus-neo",
+    "eduardoabreu81/extra-networks-adv-neo",
+    "eduardoabreu81/sd-webui-prompt-studio-neo",
+    "eduardoabreu81/sd-webui-tagcomplete-neo",
+    "eduardoabreu81/sd-webui-prompt-all-in-one-neo",
+    "eduardoabreu81/sd-module-folders-neo",
+    "eduardoabreu81/anima-reference-forge-neo",
+    "eduardoabreu81/krea2-edit-forge-neo",
+    "eduardoabreu81/qwen2.1-forge-neo",
+    "eduardoabreu81/flux3-image-forge-neo",
+    "eduardoabreu81/fibo2-forge-neo",
+}
+
 # repo -> (display name, category tags) — description comes from GitHub when usable
 NEO_ADDITIONS = {
     "eduardoabreu81/iris-3b-forge-neo": ("Iris-3B for Forge Neo", ["models"]),
@@ -196,6 +214,7 @@ def main():
     base = json.loads((HERE / "a1111_index.json").read_text(encoding="utf-8"))
     tags_root = base.get("tags", {})
     tags_root["forge-neo"] = "Made for / verified with Forge Neo (sd-webui-forge-classic)"
+    tags_root["reforge"] = "Also runs on reForge (Panchovix, Gradio 6)"
 
     cache = load_cache(HERE / "idx_status.tsv")
     additions_cache = load_cache(HERE / "neo_status.tsv")
@@ -257,7 +276,7 @@ def main():
             "url": canonical,
             "description": desc,
             "added": TODAY,
-            "tags": ["forge-neo"] + cat_tags,
+            "tags": ["forge-neo"] + (["reforge"] if repo in REFORGE_COMPATIBLE else []) + cat_tags,
             "full_name": full,
             "github_description": gh_desc,
             "stars": int(stars),
