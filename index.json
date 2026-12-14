@@ -7580,7 +7580,7 @@
   {
    "name": "🟢 Character Finder",
    "url": "https://github.com/eduardoabreu81/sd-character-finder",
-   "description": "Browse 39,000 anime characters and 19,800 artist styles from Danbooru, e621 and AnimaDex offline, with pictures, and send their tags to your prompt in one click",
+   "description": "Browse 39,000 anime characters and 19,800 artist styles from Danbooru, e621 and AnimaDex offline, with pictures, in Forge Neo, reForge, Forge or A1111, and send their tags to your prompt in one click",
    "added": "2026-12-03",
    "tags": [
     "forge-neo",
