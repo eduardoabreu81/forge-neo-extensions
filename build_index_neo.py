@@ -47,6 +47,9 @@ REFORGE_COMPATIBLE = {
     "eduardoabreu81/qwen2.1-forge-neo",
     "eduardoabreu81/flux3-image-forge-neo",
     "eduardoabreu81/fibo2-forge-neo",
+    "eduardoabreu81/sd-character-finder",
+    "eduardoabreu81/sd-wildcard-composer-neo",
+    "eduardoabreu81/forge-neo-theme",
 }
 
 # repo -> (display name, category tags) — description comes from GitHub when usable

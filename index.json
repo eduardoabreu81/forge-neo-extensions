@@ -5849,14 +5849,15 @@
   {
    "name": "🟢 Wildcard Composer Neo",
    "url": "https://github.com/eduardoabreu81/sd-wildcard-composer-neo",
-   "description": "Wildcard Composer Neo",
+   "description": "Category → item picker that inserts __wildcard__ tokens into the prompt in Forge Neo or reForge, instead of hunting through folders. Works with sd-dynamic-prompts.",
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
+    "reforge",
     "prompting"
    ],
    "full_name": "eduardoabreu81/sd-wildcard-composer-neo",
-   "github_description": "",
+   "github_description": "Category → item picker that inserts __wildcard__ tokens into the prompt in Forge Neo or reForge, instead of hunting through folders. Works with sd-dynamic-prompts.",
    "stars": 1,
    "created_at": "2026-08-19T00:00:00Z",
    "commit_time": "2026-09-22T00:00:00Z",
@@ -7324,14 +7325,15 @@
   {
    "name": "🟢 Forge Neo Theme",
    "url": "https://github.com/eduardoabreu81/forge-neo-theme",
-   "description": "A modular theme for Forge Neo: flat cards, 7 accent colors and toggleable modules for dropdowns, scrollbars, tables and tag autocomplete.",
+   "description": "A modular theme for Forge Neo and reForge: flat cards, 7 accent colors and toggleable modules for dropdowns, scrollbars, tables and tag autocomplete.",
    "added": "2026-11-20",
    "tags": [
     "forge-neo",
+    "reforge",
     "UI related"
    ],
    "full_name": "eduardoabreu81/forge-neo-theme",
-   "github_description": "A modular theme for Forge Neo: flat cards, 7 accent colors and toggleable modules for dropdowns, scrollbars, tables and tag autocomplete.",
+   "github_description": "A modular theme for Forge Neo and reForge: flat cards, 7 accent colors and toggleable modules for dropdowns, scrollbars, tables and tag autocomplete.",
    "stars": 0,
    "created_at": "2026-07-17T00:00:00Z",
    "commit_time": "2026-11-17T00:00:00Z",
@@ -7579,11 +7581,12 @@
    "added": "2026-12-03",
    "tags": [
     "forge-neo",
+    "reforge",
     "prompting",
     "tab"
    ],
    "full_name": "eduardoabreu81/sd-character-finder",
-   "github_description": "🔍 A Stable Diffusion WebUI (A1111/Forge) extension to browse 20,000+ Danbooru characters offline and easily send their tags directly to your prompt.",
+   "github_description": "🔍 Browse 39,000+ anime characters and 19,800+ artist styles from Danbooru, e621 and AnimaDex offline in Stable Diffusion WebUI, Forge, Forge Neo and reForge, and send their tags to your prompt",
    "stars": 19,
    "created_at": "2026-03-12T00:00:00Z",
    "commit_time": "2026-11-16T00:00:00Z",
