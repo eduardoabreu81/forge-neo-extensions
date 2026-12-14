@@ -5620,7 +5620,7 @@
   {
    "name": "🟢 Qwen-Image 2.1 for Forge Neo",
    "url": "https://github.com/eduardoabreu81/qwen2.1-forge-neo",
-   "description": "Qwen-Image 2.1 for Forge Neo",
+   "description": "Qwen-Image 2.1 for Stable Diffusion WebUI Forge Neo and reForge: text-to-image, transparent backgrounds and editing with up to 10 reference images",
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
@@ -5628,7 +5628,7 @@
     "models"
    ],
    "full_name": "eduardoabreu81/qwen2.1-forge-neo",
-   "github_description": "",
+   "github_description": "Qwen-Image 2.1 for Stable Diffusion WebUI Forge Neo and reForge: text-to-image, transparent backgrounds and editing with up to 10 reference images",
    "stars": 0,
    "created_at": "2026-09-30T00:00:00Z",
    "commit_time": "2026-10-10T00:00:00Z",
@@ -5749,7 +5749,7 @@
   {
    "name": "🟢 Prompt All In One NEO",
    "url": "https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo",
-   "description": "This is an extension based on sd-webui, aimed at improving the user experience of the prompt/negative prompt input box. It has a more intuitive and powerful input interface function, and provides automatic translation, h",
+   "description": "Prompt All-in-One for Forge Neo and reForge: a tag-chip prompt editor with translation, history and favorites. Also available merged with TagComplete in Prompt Studio Neo.",
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
@@ -5758,7 +5758,7 @@
     "tab"
    ],
    "full_name": "eduardoabreu81/sd-webui-prompt-all-in-one-neo",
-   "github_description": "This is an extension based on sd-webui, aimed at improving the user experience of the prompt/negative prompt input box. It has a more intuitive and powerful input interface function, and provides automatic translation, h",
+   "github_description": "Prompt All-in-One for Forge Neo and reForge: a tag-chip prompt editor with translation, history and favorites. Also available merged with TagComplete in Prompt Studio Neo.",
    "stars": 39,
    "created_at": "2026-03-02T00:00:00Z",
    "commit_time": "2026-10-04T00:00:00Z",
@@ -5767,7 +5767,7 @@
   {
    "name": "🟢 TagComplete Neo",
    "url": "https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo",
-   "description": "Booru style tag autocompletion for Stable Diffusion WebUI Forge Neo",
+   "description": "Booru-style tag autocompletion for Forge Neo and reForge: Danbooru, e621, LoRA and wildcards. Also available merged with Prompt All-in-One in Prompt Studio Neo.",
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
@@ -5775,7 +5775,7 @@
     "prompting"
    ],
    "full_name": "eduardoabreu81/sd-webui-tagcomplete-neo",
-   "github_description": "Booru style tag autocompletion for Stable Diffusion WebUI Forge Neo",
+   "github_description": "Booru-style tag autocompletion for Forge Neo and reForge: Danbooru, e621, LoRA and wildcards. Also available merged with Prompt All-in-One in Prompt Studio Neo.",
    "stars": 27,
    "created_at": "2026-03-02T00:00:00Z",
    "commit_time": "2026-09-25T00:00:00Z",
@@ -5784,7 +5784,7 @@
   {
    "name": "🟢 Prompt Studio Neo",
    "url": "https://github.com/eduardoabreu81/sd-webui-prompt-studio-neo",
-   "description": "Prompt Studio Neo",
+   "description": "The all-in-one prompt workstation for Forge Neo and reForge: Prompt All-in-One's tag-chip editor (translation, history, favorites, quality presets) and TagComplete's Danbooru/e621 autocompletion with LoRA trigger words, unified in one extension.",
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
@@ -5792,7 +5792,7 @@
     "prompting"
    ],
    "full_name": "eduardoabreu81/sd-webui-prompt-studio-neo",
-   "github_description": "",
+   "github_description": "The all-in-one prompt workstation for Forge Neo and reForge: Prompt All-in-One's tag-chip editor (translation, history, favorites, quality presets) and TagComplete's Danbooru/e621 autocompletion with LoRA trigger words, unified in one extension.",
    "stars": 2,
    "created_at": "2026-06-10T00:00:00Z",
    "commit_time": "2026-10-04T00:00:00Z",
@@ -5997,7 +5997,7 @@
   {
    "name": "🟢 Civitai Browser Neo",
    "url": "https://github.com/eduardoabreu81/sd-civitai-browser-neo",
-   "description": "Modern evolution of sd-civitai-browser-plus rebuilt from the ground up for Forge Neo — with auto-organization, disk usage dashboard, creator management, and native support for the latest model architectures (FLUX, Wan, Q",
+   "description": "Modern evolution of sd-civitai-browser-plus rebuilt from the ground up for Forge Neo and reForge — with auto-organization, disk usage dashboard, creator management, and native support for the latest model architectures (FLUX, Wan, Qwen, Pony, Illustrious, and more).",
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
@@ -6007,7 +6007,7 @@
     "online"
    ],
    "full_name": "eduardoabreu81/sd-civitai-browser-neo",
-   "github_description": "Modern evolution of sd-civitai-browser-plus rebuilt from the ground up for Forge Neo — with auto-organization, disk usage dashboard, creator management, and native support for the latest model architectures (FLUX, Wan, Q",
+   "github_description": "Modern evolution of sd-civitai-browser-plus rebuilt from the ground up for Forge Neo and reForge — with auto-organization, disk usage dashboard, creator management, and native support for the latest model architectures (FLUX, Wan, Qwen, Pony, Illustrious, and more).",
    "stars": 21,
    "created_at": "2026-02-12T00:00:00Z",
    "commit_time": "2026-10-04T00:00:00Z",
@@ -6259,7 +6259,7 @@
   {
    "name": "🟢 Krea 2 Edit V2",
    "url": "https://github.com/eduardoabreu81/krea2-edit-forge-neo",
-   "description": "Krea 2 Identity Edit V2 / General Edit V2 controls for Forge Neo: reference boost, placement (aligned / beside), fit and grounding",
+   "description": "Krea 2 Identity Edit V2 / General Edit V2 controls for Forge Neo and reForge: reference boost, placement (aligned / beside), fit and grounding",
    "added": "2026-10-25",
    "tags": [
     "forge-neo",
@@ -6267,7 +6267,7 @@
     "editing"
    ],
    "full_name": "eduardoabreu81/krea2-edit-forge-neo",
-   "github_description": "Krea 2 Identity Edit V2 / General Edit V2 controls for Forge Neo: reference boost, placement (aligned / beside), fit and grounding",
+   "github_description": "Krea 2 Identity Edit V2 / General Edit V2 controls for Forge Neo and reForge: reference boost, placement (aligned / beside), fit and grounding",
    "stars": 0,
    "created_at": "2026-10-25T00:00:00Z",
    "commit_time": "2026-10-25T00:00:00Z",
@@ -6504,7 +6504,7 @@
   {
    "name": "🟢 FIBO 2 for Forge Neo",
    "url": "https://github.com/eduardoabreu81/fibo2-forge-neo",
-   "description": "FIBO 2.0 for Stable Diffusion WebUI Forge Neo: Bria's Dev and Edit Turbo with structured JSON captions, text rendering, edits in img2img and inpaint, INT8 and GGUF",
+   "description": "FIBO 2.0 for Stable Diffusion WebUI Forge Neo and reForge: Bria's Dev and Edit Turbo with structured JSON captions, text rendering, edits in img2img and inpaint, INT8 and GGUF",
    "added": "2026-10-25",
    "tags": [
     "forge-neo",
@@ -6512,7 +6512,7 @@
     "models"
    ],
    "full_name": "eduardoabreu81/fibo2-forge-neo",
-   "github_description": "FIBO 2.0 for Stable Diffusion WebUI Forge Neo: Bria's Dev and Edit Turbo with structured JSON captions, text rendering, edits in img2img and inpaint, INT8 and GGUF",
+   "github_description": "FIBO 2.0 for Stable Diffusion WebUI Forge Neo and reForge: Bria's Dev and Edit Turbo with structured JSON captions, text rendering, edits in img2img and inpaint, INT8 and GGUF",
    "stars": 2,
    "created_at": "2026-10-22T00:00:00Z",
    "commit_time": "2026-10-25T00:00:00Z",
@@ -6521,7 +6521,7 @@
   {
    "name": "🟢 Regional Boxes",
    "url": "https://github.com/eduardoabreu81/sd-regional-boxes-neo",
-   "description": "Draw boxes in Forge Neo and hand them to the model in its own format: coordinates for FLUX 3, marks on the image for Qwen-Image 2.1, a JSON layout for MOSS-Image",
+   "description": "Draw boxes in Forge Neo or reForge and hand them to the model in its own format: coordinates for FLUX 3, marks on the image for Qwen-Image 2.1, a JSON layout for MOSS-Image",
    "added": "2026-10-25",
    "tags": [
     "forge-neo",
@@ -6529,7 +6529,7 @@
     "prompting"
    ],
    "full_name": "eduardoabreu81/sd-regional-boxes-neo",
-   "github_description": "Draw boxes in Forge Neo and hand them to the model in its own format: coordinates for FLUX 3, marks on the image for Qwen-Image 2.1, a JSON layout for MOSS-Image",
+   "github_description": "Draw boxes in Forge Neo or reForge and hand them to the model in its own format: coordinates for FLUX 3, marks on the image for Qwen-Image 2.1, a JSON layout for MOSS-Image",
    "stars": 8,
    "created_at": "2026-10-15T00:00:00Z",
    "commit_time": "2026-10-17T00:00:00Z",
@@ -6779,7 +6779,7 @@
   {
    "name": "🟢 Anima Reference",
    "url": "https://github.com/eduardoabreu81/anima-reference-forge-neo",
-   "description": "Anima character reference for Stable Diffusion WebUI Forge Neo: one picture of a character, any scene from the prompt, with ElectronGirl's Ref Adapter and AnticPan's Role Ref KV",
+   "description": "Anima character reference for Stable Diffusion WebUI Forge Neo and reForge: one picture of a character, any scene from the prompt, with ElectronGirl's Ref Adapter and AnticPan's Role Ref KV",
    "added": "2026-10-28",
    "tags": [
     "forge-neo",
@@ -6787,7 +6787,7 @@
     "editing"
    ],
    "full_name": "eduardoabreu81/anima-reference-forge-neo",
-   "github_description": "Anima character reference for Stable Diffusion WebUI Forge Neo: one picture of a character, any scene from the prompt, with ElectronGirl's Ref Adapter and AnticPan's Role Ref KV",
+   "github_description": "Anima character reference for Stable Diffusion WebUI Forge Neo and reForge: one picture of a character, any scene from the prompt, with ElectronGirl's Ref Adapter and AnticPan's Role Ref KV",
    "stars": 0,
    "created_at": "2026-10-28T00:00:00Z",
    "commit_time": "2026-10-28T00:00:00Z",
@@ -7013,7 +7013,7 @@
   {
    "name": "🟢 Resolution Plus",
    "url": "https://github.com/eduardoabreu81/sd-resolution-plus-neo",
-   "description": "Image sizes past 2048 in Forge Neo - aspect ratio lock, megapixel tiers and presets side by side, without editing ui-config.json",
+   "description": "Image sizes past 2048 in Forge Neo and reForge - aspect ratio lock, megapixel tiers and presets side by side, without editing ui-config.json",
    "added": "2026-11-18",
    "tags": [
     "forge-neo",
@@ -7021,7 +7021,7 @@
     "UI related"
    ],
    "full_name": "eduardoabreu81/sd-resolution-plus-neo",
-   "github_description": "Image sizes past 2048 in Forge Neo - aspect ratio lock, megapixel tiers and presets side by side, without editing ui-config.json",
+   "github_description": "Image sizes past 2048 in Forge Neo and reForge - aspect ratio lock, megapixel tiers and presets side by side, without editing ui-config.json",
    "stars": 0,
    "created_at": "2026-11-18T00:00:00Z",
    "commit_time": "2026-11-18T00:00:00Z",
@@ -7225,7 +7225,7 @@
   {
    "name": "🟢 FLUX 3 Image for Forge Neo",
    "url": "https://github.com/eduardoabreu81/flux3-image-forge-neo",
-   "description": "FLUX 3 Image Klein for Stable Diffusion WebUI Forge Neo: text-to-image, editing with up to 10 reference images and layouts by boxes, even on 8 GB GPUs",
+   "description": "FLUX 3 Image Klein for Stable Diffusion WebUI Forge Neo and reForge: text-to-image, editing with up to 10 reference images and layouts by boxes, even on 8 GB GPUs",
    "added": "2026-11-20",
    "tags": [
     "forge-neo",
@@ -7233,7 +7233,7 @@
     "models"
    ],
    "full_name": "eduardoabreu81/flux3-image-forge-neo",
-   "github_description": "FLUX 3 Image Klein for Stable Diffusion WebUI Forge Neo: text-to-image, editing with up to 10 reference images and layouts by boxes, even on 8 GB GPUs",
+   "github_description": "FLUX 3 Image Klein for Stable Diffusion WebUI Forge Neo and reForge: text-to-image, editing with up to 10 reference images and layouts by boxes, even on 8 GB GPUs",
    "stars": 4,
    "created_at": "2026-10-15T00:00:00Z",
    "commit_time": "2026-11-16T00:00:00Z",
@@ -7356,7 +7356,7 @@
   {
    "name": "🟢 Module Folders",
    "url": "https://github.com/eduardoabreu81/sd-module-folders-neo",
-   "description": "Module Folders for Stable Diffusion WebUI Forge Neo: the VAE / Text Encoder dropdown grouped into VAE and TE, each ordered by folder",
+   "description": "Module Folders for Stable Diffusion WebUI Forge Neo and reForge: the VAE and text encoder dropdowns ordered by folder",
    "added": "2026-11-24",
    "tags": [
     "forge-neo",
@@ -7364,7 +7364,7 @@
     "UI related"
    ],
    "full_name": "eduardoabreu81/sd-module-folders-neo",
-   "github_description": "Module Folders for Stable Diffusion WebUI Forge Neo: the VAE / Text Encoder dropdown grouped into VAE and TE, each ordered by folder",
+   "github_description": "Module Folders for Stable Diffusion WebUI Forge Neo and reForge: the VAE and text encoder dropdowns ordered by folder",
    "stars": 0,
    "created_at": "2026-11-25T00:00:00Z",
    "commit_time": "2026-11-25T00:00:00Z",
@@ -7526,7 +7526,7 @@
   {
    "name": "🟢 Pose 3D",
    "url": "https://github.com/eduardoabreu81/sd-pose-3d-neo",
-   "description": "Pose up to 4 MakeHuman figures in 3D and send them to ControlNet in one click: Anima's 3D pose model (downloaded on the first start), OpenPose, depth or a mask, with the pose and the camera written into the prompt, one sentence per figure",
+   "description": "Pose up to 4 MakeHuman figures in 3D, in Forge Neo or reForge, and send them to ControlNet in one click: Anima's 3D pose model (downloaded on the first start), OpenPose, depth or a mask, with the pose and the camera written into the prompt, one sentence per figure",
    "added": "2026-12-03",
    "tags": [
     "forge-neo",
@@ -7534,7 +7534,7 @@
     "manipulations"
    ],
    "full_name": "eduardoabreu81/sd-pose-3d-neo",
-   "github_description": "3D pose editor for Forge Neo: pose up to 4 MakeHuman figures and send them to ControlNet - Anima's 3D pose, OpenPose, depth or a mask - with the pose written into the prompt",
+   "github_description": "3D pose editor for Forge Neo and reForge: pose up to 4 MakeHuman figures and send them to ControlNet - Anima's 3D pose, OpenPose, depth or a mask - with the pose written into the prompt",
    "stars": 0,
    "created_at": "2026-12-03T00:00:00Z",
    "commit_time": "2026-12-03T00:00:00Z",
@@ -7624,7 +7624,7 @@
   {
    "name": "🟢 Extra Networks Advanced",
    "url": "https://github.com/eduardoabreu81/extra-networks-adv-neo",
-   "description": "A precise search for the Extra Networks tabs of Forge Neo: finds LoRAs by their Civitai name and trigger words even when the file is called 1.safetensors, filters by folder (add or exclude folders) and by base model, with exact words, exclusions and OR. Turns on and off without a reload",
+   "description": "A precise search for the Extra Networks tabs of Forge Neo and reForge: finds LoRAs by their Civitai name and trigger words even when the file is called 1.safetensors, filters by folder (add or exclude folders) and by base model, with exact words, exclusions and OR. Turns on and off without a reload",
    "added": "2026-12-11",
    "tags": [
     "forge-neo",
@@ -7632,7 +7632,7 @@
     "UI related"
    ],
    "full_name": "eduardoabreu81/extra-networks-adv-neo",
-   "github_description": "Precise Extra Networks search for Forge Neo: find LoRAs by Civitai name and trigger words, real folder filter, base model chips",
+   "github_description": "Precise Extra Networks search for Forge Neo and reForge: find LoRAs by Civitai name and trigger words, real folder filter, base model chips",
    "stars": 0,
    "created_at": "2026-12-11T04:44:15Z",
    "commit_time": "2026-12-11T04:46:33Z",
