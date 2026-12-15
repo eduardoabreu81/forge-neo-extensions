@@ -184,6 +184,7 @@ NEO_ADDITIONS = {
     "eduardoabreu81/extra-networks-adv-neo": ("Extra Networks Advanced", ["UI related"]),
     "ukr8b3g-cmyk/Quicksettings-Layout": ("Quicksettings Layout", ["UI related"]),
     "ukr8b3g-cmyk/easy-prompt-selector-edit": ("Easy Prompt Selector Edit", ["prompting"]),
+    "aoleg/sd-webui-agent-scheduler-neo": ("Agent Scheduler (aoleg)", ["tab"]),
 }
 
 
