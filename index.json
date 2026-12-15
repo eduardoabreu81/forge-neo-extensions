@@ -7262,14 +7262,15 @@
   {
    "name": "🟢 PAN 2 for Forge Neo",
    "url": "https://github.com/eduardoabreu81/pan2-forge-neo",
-   "description": "Generate videos of up to 20 seconds with PAN 2, the world model by IFM (MBZUAI), inside Stable Diffusion WebUI Forge Neo: text to video, image to video, and structured scene descriptions.",
+   "description": "PAN 2 and FastPAN2, the world models by IFM (MBZUAI), for Forge Neo and reForge: videos of up to 20 seconds from text or from a picture, with structured scene descriptions",
    "added": "2026-11-20",
    "tags": [
     "forge-neo",
+    "reforge",
     "models"
    ],
    "full_name": "eduardoabreu81/pan2-forge-neo",
-   "github_description": "Generate videos of up to 20 seconds with PAN 2, the world model by IFM (MBZUAI), inside Stable Diffusion WebUI Forge Neo: text to video, image to video, and structured scene descriptions.",
+   "github_description": "PAN 2 and FastPAN2, the world models by IFM (MBZUAI), for Forge Neo and reForge: videos of up to 20 seconds from text or from a picture, with structured scene descriptions",
    "stars": 0,
    "created_at": "2026-11-12T00:00:00Z",
    "commit_time": "2026-11-16T00:00:00Z",
@@ -7548,14 +7549,15 @@
   {
    "name": "🟢 Ming-Image for Forge Neo",
    "url": "https://github.com/eduardoabreu81/ming-image-forge-neo",
-   "description": "Ming-Image for Stable Diffusion WebUI Forge Neo: layout JSON prompts with exact colors, editing by reference, RGBA transparency and layer decomposition, with bf16, int8 and w4a8 files",
+   "description": "Ming-Image for Forge Neo and reForge: layout prompts with exact colors, editing by reference and transparent backgrounds, plus layer decomposition on Forge Neo, with bf16, int8 and w4a8 files",
    "added": "2026-12-03",
    "tags": [
     "forge-neo",
+    "reforge",
     "models"
    ],
    "full_name": "eduardoabreu81/ming-image-forge-neo",
-   "github_description": "Ming-Image for Stable Diffusion WebUI Forge Neo: layout JSON prompts with exact colors, editing by reference, RGBA transparency and layer decomposition, with bf16, int8 and w4a8 files",
+   "github_description": "Ming-Image for Forge Neo and reForge: layout prompts with exact colors, editing by reference and transparent backgrounds, plus layer decomposition on Forge Neo, with bf16, int8 and w4a8 files",
    "stars": 1,
    "created_at": "2026-11-29T00:00:00Z",
    "commit_time": "2026-11-29T00:00:00Z",

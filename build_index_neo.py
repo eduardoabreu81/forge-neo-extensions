@@ -53,6 +53,8 @@ REFORGE_COMPATIBLE = {
     "eduardoabreu81/sd-webui-state-manager-neo",
     "eduardoabreu81/visage-forge-neo",
     "eduardoabreu81/moss-image-forge-neo",
+    "eduardoabreu81/ming-image-forge-neo",
+    "eduardoabreu81/pan2-forge-neo",
 }
 
 # repo -> (display name, category tags) — description comes from GitHub when usable
