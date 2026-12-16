@@ -6524,7 +6524,7 @@
   {
    "name": "🟢 Regional Boxes",
    "url": "https://github.com/eduardoabreu81/sd-regional-boxes-neo",
-   "description": "Draw boxes in Forge Neo or reForge and hand them to the model in its own format: coordinates for FLUX 3, marks on the image for Qwen-Image 2.1, a JSON layout for MOSS-Image",
+   "description": "Draw boxes in Forge Neo or reForge and hand them to the model in its own format: FLUX 3, Qwen-Image 2.1, MOSS-Image, Ming-Image and Ideogram. For video, lay out the clip on a timeline: PAN 2 and MiniMax H3",
    "added": "2026-10-25",
    "tags": [
     "forge-neo",
@@ -6532,7 +6532,7 @@
     "prompting"
    ],
    "full_name": "eduardoabreu81/sd-regional-boxes-neo",
-   "github_description": "Draw boxes in Forge Neo or reForge and hand them to the model in its own format: coordinates for FLUX 3, marks on the image for Qwen-Image 2.1, a JSON layout for MOSS-Image",
+   "github_description": "Draw boxes in Forge Neo or reForge and hand them to the model in its own format: FLUX 3, Qwen-Image 2.1, MOSS-Image, Ming-Image and Ideogram. For video, lay out the clip on a timeline: PAN 2 and MiniMax H3",
    "stars": 8,
    "created_at": "2026-10-15T00:00:00Z",
    "commit_time": "2026-10-17T00:00:00Z",
