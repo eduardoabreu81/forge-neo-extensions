@@ -7566,14 +7566,15 @@
   {
    "name": "🟢 SenseNova-U1.6 for Forge Neo",
    "url": "https://github.com/eduardoabreu81/sensenova-forge-neo",
-   "description": "SenseNova-U1.6 for Stable Diffusion WebUI Forge Neo: the 8B MoT pixel-space model natively, with editing by reference pictures, think mode, turbo LoRAs and int8, FP8 and GGUF checkpoints",
+   "description": "SenseNova-U1.6 for Forge Neo and reForge: the 8B model that draws directly in pixels, with editing by reference pictures, think mode, turbo LoRAs and int8, FP8 and GGUF checkpoints",
    "added": "2026-12-03",
    "tags": [
     "forge-neo",
+    "reforge",
     "models"
    ],
    "full_name": "eduardoabreu81/sensenova-forge-neo",
-   "github_description": "SenseNova-U1.6 for Stable Diffusion WebUI Forge Neo: the 8B MoT pixel-space model natively, with editing by reference pictures, think mode, turbo LoRAs and int8, FP8 and GGUF checkpoints",
+   "github_description": "SenseNova-U1.6 for Forge Neo and reForge: the 8B model that draws directly in pixels, with editing by reference pictures, think mode, turbo LoRAs and int8, FP8 and GGUF checkpoints",
    "stars": 1,
    "created_at": "2026-11-29T00:00:00Z",
    "commit_time": "2026-11-29T00:00:00Z",

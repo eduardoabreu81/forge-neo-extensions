@@ -55,6 +55,7 @@ REFORGE_COMPATIBLE = {
     "eduardoabreu81/moss-image-forge-neo",
     "eduardoabreu81/ming-image-forge-neo",
     "eduardoabreu81/pan2-forge-neo",
+    "eduardoabreu81/sensenova-forge-neo",
 }
 
 # repo -> (display name, category tags) — description comes from GitHub when usable
