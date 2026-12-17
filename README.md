@@ -4,8 +4,8 @@
 
 [![Forge Neo](https://img.shields.io/badge/Forge-Neo-blue)](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)
 [![Default index](https://img.shields.io/badge/Forge_Neo-default_index-success)](https://github.com/Haoming02/sd-webui-forge-classic/commit/e67193d9)
-[![Entries](https://img.shields.io/badge/Entries-462-brightgreen)](index.json)
-[![Forge Neo tagged](https://img.shields.io/badge/Forge_Neo_tagged-144-informational)](index.json)
+[![Entries](https://img.shields.io/badge/Entries-463-brightgreen)](index.json)
+[![Forge Neo tagged](https://img.shields.io/badge/Forge_Neo_tagged-145-informational)](index.json)
 [![reForge tagged](https://img.shields.io/badge/reForge_tagged-30-informational)](index.json)
 
 > **The default extension index of [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**
@@ -53,13 +53,13 @@ Made an extension that runs on Forge Neo, or found one missing? [Open an issue](
 
 ## The Forge Neo list
 
-All 144 Forge Neo extensions, with what each one does, are on the **[wiki](https://github.com/eduardoabreu81/forge-neo-extensions/wiki)**, sorted by topic:
+All 145 Forge Neo extensions, with what each one does, are on the **[wiki](https://github.com/eduardoabreu81/forge-neo-extensions/wiki)**, sorted by topic:
 
 | Topic | Extensions |
 | --- | :---: |
 | 🛠️ [Workflow & Interface](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Workflow-and-Interface) | 31 |
 | ✍️ [Prompting](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Prompting) | 31 |
-| 🎲 [Sampling & Guidance](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Sampling-and-Guidance) | 16 |
+| 🎲 [Sampling & Guidance](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Sampling-and-Guidance) | 17 |
 | 📦 [Models: Merge, Convert & Download](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Models-Merge-Convert-and-Download) | 14 |
 | 🚀 [Model Engines](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Model-Engines) | 14 |
 | 🎭 [Detailing, Inpainting & Faces](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Detailing-Inpainting-and-Faces) | 11 |
