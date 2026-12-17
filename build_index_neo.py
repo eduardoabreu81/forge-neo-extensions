@@ -58,6 +58,10 @@ REFORGE_COMPATIBLE = {
     "eduardoabreu81/sensenova-forge-neo",
     "eduardoabreu81/ideogram-forge-neo",
     "eduardoabreu81/minimax-h3-forge-neo",
+    "eduardoabreu81/iris-z-forge-neo",
+    "eduardoabreu81/iris-3b-forge-neo",
+    "eduardoabreu81/pjit-21k-forge-neo",
+    "eduardoabreu81/idol-forge-neo",
 }
 
 # repo -> (display name, category tags) — description comes from GitHub when usable

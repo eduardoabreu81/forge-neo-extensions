@@ -5588,14 +5588,15 @@
   {
    "name": "🟢 Iris-3B for Forge Neo",
    "url": "https://github.com/eduardoabreu81/iris-3b-forge-neo",
-   "description": "Iris-3B for Forge Neo",
+   "description": "Iris 3B for Forge Neo and reForge: images drawn directly in pixels, 4x restoration, depth maps and 4-step turbo images",
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
+    "reforge",
     "models"
    ],
    "full_name": "eduardoabreu81/iris-3b-forge-neo",
-   "github_description": "",
+   "github_description": "Iris 3B for Forge Neo and reForge: images drawn directly in pixels, 4x restoration, depth maps and 4-step turbo images",
    "stars": 2,
    "created_at": "2026-10-11T00:00:00Z",
    "commit_time": "2026-10-12T00:00:00Z",
@@ -6801,14 +6802,15 @@
   {
    "name": "🟢 Idol for Forge Neo",
    "url": "https://github.com/eduardoabreu81/idol-forge-neo",
-   "description": "Turn one picture into a 3D Gaussian splat with Idol inside Stable Diffusion WebUI Forge Neo: img2img, Idol Turbo, .ply, .spz and .glb export, and a 3D viewer.",
+   "description": "Idol for Forge Neo and reForge: turn one picture into a 3D Gaussian splat, saved as .ply, .spz or a .glb mesh",
    "added": "2026-11-06",
    "tags": [
     "forge-neo",
+    "reforge",
     "models"
    ],
    "full_name": "eduardoabreu81/idol-forge-neo",
-   "github_description": "Turn one picture into a 3D Gaussian splat with Idol inside Stable Diffusion WebUI Forge Neo: img2img, Idol Turbo, .ply, .spz and .glb export, and a 3D viewer.",
+   "github_description": "Idol for Forge Neo and reForge: turn one picture into a 3D Gaussian splat, saved as .ply, .spz or a .glb mesh",
    "stars": 0,
    "created_at": "2026-11-06T00:00:00Z",
    "commit_time": "2026-11-06T00:00:00Z",
@@ -7214,14 +7216,15 @@
   {
    "name": "🟢 Iris-Z for Forge Neo",
    "url": "https://github.com/eduardoabreu81/iris-z-forge-neo",
-   "description": "Iris-Z for Stable Diffusion WebUI Forge Neo: one FLUX.2 [klein] 9B model that paints images and reads their depth",
+   "description": "Iris-Z for Forge Neo and reForge: one FLUX.2 [klein] 9B model that paints images, reads their depth and repaints a scene from it",
    "added": "2026-11-20",
    "tags": [
     "forge-neo",
+    "reforge",
     "models"
    ],
    "full_name": "eduardoabreu81/iris-z-forge-neo",
-   "github_description": "Iris-Z for Stable Diffusion WebUI Forge Neo: one FLUX.2 [klein] 9B model that paints images and reads their depth",
+   "github_description": "Iris-Z for Forge Neo and reForge: one FLUX.2 [klein] 9B model that paints images, reads their depth and repaints a scene from it",
    "stars": 0,
    "created_at": "2026-11-15T00:00:00Z",
    "commit_time": "2026-11-16T00:00:00Z",
@@ -7280,14 +7283,15 @@
   {
    "name": "🟢 P-JiT 21K for Forge Neo",
    "url": "https://github.com/eduardoabreu81/pjit-21k-forge-neo",
-   "description": "P-JiT 21K for Stable Diffusion WebUI Forge Neo: Linum's small pixel-space text-to-image model, with no VAE, on 8 GB GPUs",
+   "description": "P-JiT 21K for Forge Neo and reForge: Linum's small text-to-image model that draws directly in pixels, with no VAE",
    "added": "2026-11-20",
    "tags": [
     "forge-neo",
+    "reforge",
     "models"
    ],
    "full_name": "eduardoabreu81/pjit-21k-forge-neo",
-   "github_description": "P-JiT 21K for Stable Diffusion WebUI Forge Neo: Linum's small pixel-space text-to-image model, with no VAE, on 8 GB GPUs",
+   "github_description": "P-JiT 21K for Forge Neo and reForge: Linum's small text-to-image model that draws directly in pixels, with no VAE",
    "stars": 0,
    "created_at": "2026-11-07T00:00:00Z",
    "commit_time": "2026-11-17T00:00:00Z",
