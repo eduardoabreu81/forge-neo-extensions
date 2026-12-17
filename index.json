@@ -7701,6 +7701,40 @@
    "created_at": "2026-07-26T16:45:53Z",
    "commit_time": "2026-12-14T21:02:59Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Prompts Between Lines",
+   "url": "https://github.com/Guyanonymous-x/guyanonymous_prompts_between_lines_sdwebui_extension",
+   "description": "Adds \"between lines\" to the built-in Prompts from File or Textbox script: each line of the list goes between the lines of your prompt, so one line can start every prompt and another can end it",
+   "added": "2026-12-17",
+   "tags": [
+    "forge-neo",
+    "script",
+    "prompting"
+   ],
+   "full_name": "Guyanonymous-x/guyanonymous_prompts_between_lines_sdwebui_extension",
+   "github_description": "Forge Neo / A1111 extension: adds 'between lines' to Prompts from file or textbox, so each list line goes between the start and end lines of your prompt",
+   "stars": 0,
+   "created_at": "2026-12-17T04:24:45Z",
+   "commit_time": "2026-12-17T04:18:43Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Guyanonymous' Drop and Create",
+   "url": "https://github.com/Guyanonymous-x/guyanonymous_drop_and_create_sdwebui_extension",
+   "description": "A tab that builds prompts by picking from Guyanonymous' Wildcards 2027 lists in menus, or rolling the parts you leave open, and sends them to txt2img, img2img or the Prompts from File or Textbox script. Downloads the lists on the first start (about 140 MB, 1.2 GB on disk)",
+   "added": "2026-12-17",
+   "tags": [
+    "forge-neo",
+    "tab",
+    "prompting"
+   ],
+   "full_name": "Guyanonymous-x/guyanonymous_drop_and_create_sdwebui_extension",
+   "github_description": "Drop and Create as a tab in Forge Neo, Forge, reForge and AUTOMATIC1111: build prompts from Guyanonymous' Wildcards 2027 and send them to txt2img, img2img or Prompts from file or textbox.",
+   "stars": 0,
+   "created_at": "2026-12-16T19:26:31Z",
+   "commit_time": "2026-12-17T03:42:50Z",
+   "default_branch": "main"
   }
  ]
 }

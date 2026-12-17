@@ -195,6 +195,8 @@ NEO_ADDITIONS = {
     "ukr8b3g-cmyk/Quicksettings-Layout": ("Quicksettings Layout", ["UI related"]),
     "ukr8b3g-cmyk/easy-prompt-selector-edit": ("Easy Prompt Selector Edit", ["prompting"]),
     "aoleg/sd-webui-agent-scheduler-neo": ("Agent Scheduler (aoleg)", ["tab"]),
+    "Guyanonymous-x/guyanonymous_prompts_between_lines_sdwebui_extension": ("Prompts Between Lines", ["script", "prompting"]),
+    "Guyanonymous-x/guyanonymous_drop_and_create_sdwebui_extension": ("Guyanonymous' Drop and Create", ["tab", "prompting"]),
 }
 
 
