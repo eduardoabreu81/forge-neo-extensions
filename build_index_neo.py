@@ -62,6 +62,7 @@ REFORGE_COMPATIBLE = {
     "eduardoabreu81/iris-3b-forge-neo",
     "eduardoabreu81/pjit-21k-forge-neo",
     "eduardoabreu81/idol-forge-neo",
+    "eduardoabreu81/sd-webui-merge-studio",
 }
 
 # repo -> (display name, category tags) — description comes from GitHub when usable

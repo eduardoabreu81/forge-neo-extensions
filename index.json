@@ -5932,15 +5932,16 @@
   {
    "name": "🟢 Merge Studio",
    "url": "https://github.com/eduardoabreu81/sd-webui-merge-studio",
-   "description": "Quantization-aware checkpoint merger for Forge Neo — merges, converts and bakes LoRAs on dequantized weights, so it stays correct on fp8, int8, nvfp4 and Anima checkpoints, not just fp16/bf16.",
+   "description": "Quantization-aware checkpoint merger for Forge Neo and reForge: merges, converts and bakes LoRAs on dequantized weights, so it stays correct on FP8, INT8, NVFP4 and Anima checkpoints, not just FP16/BF16",
    "added": "2026-10-13",
    "tags": [
     "forge-neo",
+    "reforge",
     "tab",
     "script"
    ],
    "full_name": "eduardoabreu81/sd-webui-merge-studio",
-   "github_description": "Quantization-aware checkpoint merger for Forge Neo — merges, converts and bakes LoRAs on dequantized weights, so it stays correct on fp8, int8, nvfp4 and Anima checkpoints, not just fp16/bf16.",
+   "github_description": "Quantization-aware checkpoint merger for Forge Neo and reForge: merges, converts and bakes LoRAs on dequantized weights, so it stays correct on FP8, INT8, NVFP4 and Anima checkpoints, not just FP16/BF16",
    "stars": 4,
    "created_at": "2026-09-14T00:00:00Z",
    "commit_time": "2026-09-27T00:00:00Z",
