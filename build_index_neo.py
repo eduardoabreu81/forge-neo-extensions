@@ -206,6 +206,8 @@ NEO_ADDITIONS = {
     "dsw1357/forge-neo-bsk-anima-camera-control": ("BSK Anima Camera Control", ["prompting"]),
     "pflky/sd-webui-nebula-theme": ("Nebula Theme", ["UI related"]),
     "mirabarukaso/forge-kandinsky-imagesr-fp16": ("Kandinsky ImageSR FP16", ["manipulations"]),
+    "mirabarukaso/forge-turing-fp16": ("Forge Turing FP16 (mirabarukaso)", ["models", "script"]),
+    "masterofobzene/sd-forge-neo-notification-sound": ("Notification Sound", ["UI related"]),
 }
 
 
@@ -222,6 +224,12 @@ NEO_DESCRIPTION_OVERRIDES = {
     ),
     "mirabarukaso/forge-kandinsky-imagesr-fp16": (
         "Kandinsky ImageSR 2.0 upscaler with an fp16 mode for cards without bfloat16, as an img2img script or in place of the Hires. fix second pass, with a REST API. Needs the Diffusers model folder (about 8 GB)"
+    ),
+    "mirabarukaso/forge-turing-fp16": (
+        "Two switches in Settings for Turing cards (RTX 20): run the model in fp16 and cast SageAttention to fp16. An optional installer sets up SageAttention, and Forge must then start with --skip-install"
+    ),
+    "masterofobzene/sd-forge-neo-notification-sound": (
+        "Plays your notification.mp3 when a generation ends, even with the browser minimized. Windows only"
     ),
 }
 

@@ -7879,6 +7879,39 @@
    "created_at": "2026-12-13T18:23:21Z",
    "commit_time": "2026-12-14T04:41:14Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Turing FP16 (mirabarukaso)",
+   "url": "https://github.com/mirabarukaso/forge-turing-fp16",
+   "description": "Two switches in Settings for Turing cards (RTX 20): run the model in fp16 and cast SageAttention to fp16. An optional installer sets up SageAttention, and Forge must then start with --skip-install",
+   "added": "2026-12-18",
+   "tags": [
+    "forge-neo",
+    "models",
+    "script"
+   ],
+   "full_name": "mirabarukaso/forge-turing-fp16",
+   "github_description": "Forge Neo extension for Turing fp16 compute and SageAttention casts.",
+   "stars": 0,
+   "created_at": "2026-10-30T11:40:50Z",
+   "commit_time": "2026-12-13T05:37:44Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Notification Sound",
+   "url": "https://github.com/masterofobzene/sd-forge-neo-notification-sound",
+   "description": "Plays your notification.mp3 when a generation ends, even with the browser minimized. Windows only",
+   "added": "2026-12-18",
+   "tags": [
+    "forge-neo",
+    "UI related"
+   ],
+   "full_name": "masterofobzene/sd-forge-neo-notification-sound",
+   "github_description": "This will make your Forge Neo play your 'notification.mp3' even if the browser is not in the foreground.",
+   "stars": 1,
+   "created_at": "2026-11-03T19:02:34Z",
+   "commit_time": "2026-12-01T11:33:29Z",
+   "default_branch": "main"
   }
  ]
 }
