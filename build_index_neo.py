@@ -198,6 +198,10 @@ NEO_ADDITIONS = {
     "Guyanonymous-x/guyanonymous_prompts_between_lines_sdwebui_extension": ("Prompts Between Lines", ["script", "prompting"]),
     "Guyanonymous-x/guyanonymous_drop_and_create_sdwebui_extension": ("Guyanonymous' Drop and Create", ["tab", "prompting"]),
     "eduardoabreu81/sd-samplers-plus": ("Samplers Plus", ["script"]),
+    "NeverStopGivingUp/forge-wheel-presets": ("Forge Wheel Presets", ["UI related"]),
+    "no-yoshimatsu/sd-webui-active-tab-highlight": ("Active Tab Highlight", ["UI related"]),
+    "no-yoshimatsu/sd-webui-prompt-toolbar-layout-fix": ("Prompt Toolbar Layout Fix", ["UI related"]),
+    "no-yoshimatsu/sd-webui-prompt-color-picker-scroll-fix": ("Prompt Color Picker Scroll Fix", ["UI related"]),
 }
 
 
