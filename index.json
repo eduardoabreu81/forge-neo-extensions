@@ -7815,6 +7815,70 @@
    "created_at": "2026-12-09T23:38:55Z",
    "commit_time": "2026-12-16T05:46:50Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Anima Ref Adapter",
+   "url": "https://github.com/LeonWGal/anima-ref-adapter-neo",
+   "description": "Reference-image character and style transfer for Anima in Forge Neo. Supports Anima Ref and SnapRef with up to four weighted references.",
+   "added": "2026-12-18",
+   "tags": [
+    "forge-neo",
+    "editing"
+   ],
+   "full_name": "LeonWGal/anima-ref-adapter-neo",
+   "github_description": "Reference-image character and style transfer for Anima in Forge Neo. Supports Anima Ref and SnapRef with up to four weighted references.",
+   "stars": 9,
+   "created_at": "2026-10-28T11:02:11Z",
+   "commit_time": "2026-12-01T15:56:11Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 BSK Anima Camera Control",
+   "url": "https://github.com/dsw1357/forge-neo-bsk-anima-camera-control",
+   "description": "Moves a camera around the subject on an orbit, in txt2img on Anima: direction, height, distance and tilt become camera tags and the BSK Anima Camera Control LoRA in the prompt. The LoRA is downloaded separately",
+   "added": "2026-12-18",
+   "tags": [
+    "forge-neo",
+    "prompting"
+   ],
+   "full_name": "dsw1357/forge-neo-bsk-anima-camera-control",
+   "github_description": "BSK Anima camera orbit extension for Forge Neo, ComfyUI의 시점 조절 기능을 Forge NEO에 이식한 Lora 입니다",
+   "stars": 3,
+   "created_at": "2026-11-22T13:48:05Z",
+   "commit_time": "2026-11-22T15:29:43Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Nebula Theme",
+   "url": "https://github.com/pflky/sd-webui-nebula-theme",
+   "description": "A dark theme with cyan accents, plus LoRA tags as chips under the prompt with strength buttons, brightness controls for the interface and the preview, a minimalist fullscreen viewer and a new PNG Info view",
+   "added": "2026-12-18",
+   "tags": [
+    "forge-neo",
+    "UI related"
+   ],
+   "full_name": "pflky/sd-webui-nebula-theme",
+   "github_description": "A custom UI theme extension for Forge Neo, personalized to minimize distractions and increase at-a-glance usability",
+   "stars": 2,
+   "created_at": "2026-12-04T06:20:28Z",
+   "commit_time": "2026-12-12T15:48:47Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Kandinsky ImageSR FP16",
+   "url": "https://github.com/mirabarukaso/forge-kandinsky-imagesr-fp16",
+   "description": "Kandinsky ImageSR 2.0 upscaler with an fp16 mode for cards without bfloat16, as an img2img script or in place of the Hires. fix second pass, with a REST API. Needs the Diffusers model folder (about 8 GB)",
+   "added": "2026-12-18",
+   "tags": [
+    "forge-neo",
+    "manipulations"
+   ],
+   "full_name": "mirabarukaso/forge-kandinsky-imagesr-fp16",
+   "github_description": "Forge Neo extension for Kandinsky ImageSR 2.0 with fp16_cast, Hires.fix override, and REST API.",
+   "stars": 0,
+   "created_at": "2026-12-13T18:23:21Z",
+   "commit_time": "2026-12-14T04:41:14Z",
+   "default_branch": "main"
   }
  ]
 }

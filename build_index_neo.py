@@ -202,6 +202,10 @@ NEO_ADDITIONS = {
     "no-yoshimatsu/sd-webui-active-tab-highlight": ("Active Tab Highlight", ["UI related"]),
     "no-yoshimatsu/sd-webui-prompt-toolbar-layout-fix": ("Prompt Toolbar Layout Fix", ["UI related"]),
     "no-yoshimatsu/sd-webui-prompt-color-picker-scroll-fix": ("Prompt Color Picker Scroll Fix", ["UI related"]),
+    "LeonWGal/anima-ref-adapter-neo": ("Anima Ref Adapter", ["editing"]),
+    "dsw1357/forge-neo-bsk-anima-camera-control": ("BSK Anima Camera Control", ["prompting"]),
+    "pflky/sd-webui-nebula-theme": ("Nebula Theme", ["UI related"]),
+    "mirabarukaso/forge-kandinsky-imagesr-fp16": ("Kandinsky ImageSR FP16", ["manipulations"]),
 }
 
 
@@ -209,6 +213,15 @@ NEO_DESCRIPTION_OVERRIDES = {
     "Eyn-C/sd-forge-llama-killer": (
         "Frees VRAM and system RAM held by Ollama and local llama.cpp servers before Forge Neo generation. "
         "Tries to unload models first, but can stop busy runners or standalone servers."
+    ),
+    "dsw1357/forge-neo-bsk-anima-camera-control": (
+        "Moves a camera around the subject on an orbit, in txt2img on Anima: direction, height, distance and tilt become camera tags and the BSK Anima Camera Control LoRA in the prompt. The LoRA is downloaded separately"
+    ),
+    "pflky/sd-webui-nebula-theme": (
+        "A dark theme with cyan accents, plus LoRA tags as chips under the prompt with strength buttons, brightness controls for the interface and the preview, a minimalist fullscreen viewer and a new PNG Info view"
+    ),
+    "mirabarukaso/forge-kandinsky-imagesr-fp16": (
+        "Kandinsky ImageSR 2.0 upscaler with an fp16 mode for cards without bfloat16, as an img2img script or in place of the Hires. fix second pass, with a REST API. Needs the Diffusers model folder (about 8 GB)"
     ),
 }
 
