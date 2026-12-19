@@ -208,6 +208,7 @@ NEO_ADDITIONS = {
     "mirabarukaso/forge-kandinsky-imagesr-fp16": ("Kandinsky ImageSR FP16", ["manipulations"]),
     "mirabarukaso/forge-turing-fp16": ("Forge Turing FP16 (mirabarukaso)", ["models", "script"]),
     "masterofobzene/sd-forge-neo-notification-sound": ("Notification Sound", ["UI related"]),
+    "AMGarkin/sd-web-ui-forge-neo-memory": ("Forge Neo Memory", ["models"]),
 }
 
 
@@ -230,6 +231,9 @@ NEO_DESCRIPTION_OVERRIDES = {
     ),
     "masterofobzene/sd-forge-neo-notification-sound": (
         "Plays your notification.mp3 when a generation ends, even with the browser minimized. Windows only"
+    ),
+    "AMGarkin/sd-web-ui-forge-neo-memory": (
+        "Lowers peak system RAM so larger models can load: the text encoder, diffusion model and VAE are loaded only when each phase needs them and released after. If even the diffusion model doesn't fit, it can stream layers from disk to a CUDA GPU, at the cost of slower steps. Auto mode, no startup arguments needed"
     ),
 }
 

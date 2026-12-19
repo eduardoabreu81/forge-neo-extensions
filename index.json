@@ -7912,6 +7912,22 @@
    "created_at": "2026-11-03T19:02:34Z",
    "commit_time": "2026-12-01T11:33:29Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Neo Memory",
+   "url": "https://github.com/AMGarkin/sd-web-ui-forge-neo-memory",
+   "description": "Lowers peak system RAM so larger models can load: the text encoder, diffusion model and VAE are loaded only when each phase needs them and released after. If even the diffusion model doesn't fit, it can stream layers from disk to a CUDA GPU, at the cost of slower steps. Auto mode, no startup arguments needed",
+   "added": "2026-12-19",
+   "tags": [
+    "forge-neo",
+    "models"
+   ],
+   "full_name": "AMGarkin/sd-web-ui-forge-neo-memory",
+   "github_description": "Forge Neo Memory helps with running larger models on systems with limited memory.",
+   "stars": 1,
+   "created_at": "2026-12-05T21:28:47Z",
+   "commit_time": "2026-12-19T15:32:48Z",
+   "default_branch": "main"
   }
  ]
 }
