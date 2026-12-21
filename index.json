@@ -7928,6 +7928,24 @@
    "created_at": "2026-12-05T21:28:47Z",
    "commit_time": "2026-12-19T15:32:48Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Cloud API",
+   "url": "https://github.com/eduardoabreu81/sd-cloud-api",
+   "description": "Generate in the txt2img and img2img tabs with hosted models instead of your GPU: fal, WaveSpeed, Replicate, OpenRouter, Google AI Studio, OpenAI, Civitai (community checkpoints and LoRAs, paid with Buzz) and NovelAI. Images and videos, a cost check before each run, keys in the system keychain. Needs your own key and credit with the provider",
+   "added": "2026-12-21",
+   "tags": [
+    "forge-neo",
+    "reforge",
+    "models",
+    "online"
+   ],
+   "full_name": "eduardoabreu81/sd-cloud-api",
+   "github_description": "Generate in Forge Neo or reForge with hosted models: fal, WaveSpeed, Replicate, OpenRouter, Google AI Studio, OpenAI, Civitai and NovelAI, from the txt2img and img2img tabs, images and videos",
+   "stars": 0,
+   "created_at": "2026-12-20T20:40:38Z",
+   "commit_time": "2026-12-21T15:29:57Z",
+   "default_branch": "main"
   }
  ]
 }
