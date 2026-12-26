@@ -7946,6 +7946,23 @@
    "created_at": "2026-12-20T20:40:38Z",
    "commit_time": "2026-12-21T15:29:57Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Prompt Highlight",
+   "url": "https://github.com/eduardoabreu81/sd-prompt-highlight",
+   "description": "Colors the prompt as you type in Forge Neo and reForge: weights, LoRAs, wildcards, prompt editing, comments and unmatched brackets. Also built into TagComplete Neo and Prompt Studio Neo.",
+   "added": "2026-12-26",
+   "tags": [
+    "forge-neo",
+    "reforge",
+    "prompting"
+   ],
+   "full_name": "eduardoabreu81/sd-prompt-highlight",
+   "github_description": "Prompt Highlight for Stable Diffusion WebUI Forge Neo and reForge: colors weights, LoRAs, wildcards, prompt editing and comments as you type",
+   "stars": 0,
+   "created_at": "2026-12-26T05:50:23Z",
+   "commit_time": "2026-12-26T05:47:29Z",
+   "default_branch": "main"
   }
  ]
 }
