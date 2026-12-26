@@ -213,6 +213,13 @@ NEO_ADDITIONS = {
     "mirabarukaso/forge-turing-fp16": ("Forge Turing FP16 (mirabarukaso)", ["models", "script"]),
     "masterofobzene/sd-forge-neo-notification-sound": ("Notification Sound", ["UI related"]),
     "AMGarkin/sd-web-ui-forge-neo-memory": ("Forge Neo Memory", ["models"]),
+    "a-l-e-x-d-s-9/forge-neo-toolkit": ("Forge Neo Toolkit", ["script", "UI related"]),
+    "a-l-e-x-d-s-9/forge-metadata-replay": ("Metadata Replay", ["script", "prompting"]),
+    "a-l-e-x-d-s-9/forge-layout-editor": ("Forge Layout Editor", ["tab", "prompting"]),
+    "a-l-e-x-d-s-9/sd-webui-agent-scheduler-neo": ("Agent Scheduler Neo (alexds9)", ["tab"]),
+    "ukr8b3g-cmyk/sd-forge-neo-dave": ("DAVE for Forge Neo", ["script"]),
+    "CoolWind-NightRain/sd-webui-preset-model-matcher": ("Preset Model Matcher", ["UI related"]),
+    "CoolWind-NightRain/sd-webui-prompt-studio-local-deployment": ("Prompt Studio Local Deployment", ["prompting", "tab"]),
 }
 
 

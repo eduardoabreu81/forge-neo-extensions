@@ -7963,6 +7963,122 @@
    "created_at": "2026-12-26T05:50:23Z",
    "commit_time": "2026-12-26T05:47:29Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Neo Toolkit",
+   "url": "https://github.com/a-l-e-x-d-s-9/forge-neo-toolkit",
+   "description": "Makes a grid from the gallery when you ask for one, adds an X/Y/Z plot with wrapped labels, themes and row numbers, and can keep the source aspect ratio in img2img. Optional: runs the Krea 2 and MOSS-Image text encoders on a second GPU",
+   "added": "2026-12-26",
+   "tags": [
+    "forge-neo",
+    "script",
+    "UI related"
+   ],
+   "full_name": "a-l-e-x-d-s-9/forge-neo-toolkit",
+   "github_description": "Create gallery grids on demand, customize X/Y/Z plot labels and row numbers, and preserve source aspect ratios in img2img.",
+   "stars": 0,
+   "created_at": "2026-12-19T14:20:24Z",
+   "commit_time": "2026-12-26T12:59:51Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Metadata Replay",
+   "url": "https://github.com/a-l-e-x-d-s-9/forge-metadata-replay",
+   "description": "A txt2img script that turns the metadata of pictures you already made into a queue: reuse the prompts and the settings you choose, reorder and edit the entries, pause or skip while it runs, and save the queue as JSON",
+   "added": "2026-12-26",
+   "tags": [
+    "forge-neo",
+    "script",
+    "prompting"
+   ],
+   "full_name": "a-l-e-x-d-s-9/forge-metadata-replay",
+   "github_description": "Turn image metadata into an editable txt2img queue in Forge Neo. Reuse prompts and selected settings, or export the queue as JSON.",
+   "stars": 0,
+   "created_at": "2026-11-17T13:00:24Z",
+   "commit_time": "2026-12-24T04:15:16Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Layout Editor",
+   "url": "https://github.com/a-l-e-x-d-s-9/forge-layout-editor",
+   "description": "A tab to draw regions for MOSS-Image, describe each subject and the exact text to write, and generate with your txt2img settings",
+   "added": "2026-12-26",
+   "tags": [
+    "forge-neo",
+    "tab",
+    "prompting"
+   ],
+   "full_name": "a-l-e-x-d-s-9/forge-layout-editor",
+   "github_description": "Draw regions and edit MOSS-Image layout prompts in a resizable workspace, then generate through Forge Neo’s native txt2img tab.",
+   "stars": 0,
+   "created_at": "2026-10-29T10:31:40Z",
+   "commit_time": "2026-12-24T04:15:16Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Agent Scheduler Neo (alexds9)",
+   "url": "https://github.com/a-l-e-x-d-s-9/sd-webui-agent-scheduler-neo",
+   "description": "Queue txt2img and img2img jobs with a full snapshot of the settings, follow their progress and previews on the main tab, and get the finished pictures in the main gallery. A fork of cataclisma's Neo port; install only one Agent Scheduler",
+   "added": "2026-12-26",
+   "tags": [
+    "forge-neo",
+    "tab"
+   ],
+   "full_name": "a-l-e-x-d-s-9/sd-webui-agent-scheduler-neo",
+   "github_description": "Queue jobs while Forge Neo generates images. Track live previews and queue counts on the main tab and keep completed batches in one gallery.",
+   "stars": 0,
+   "created_at": "2026-11-05T18:59:04Z",
+   "commit_time": "2026-12-24T04:15:16Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 DAVE for Forge Neo",
+   "url": "https://github.com/ukr8b3g-cmyk/sd-forge-neo-dave",
+   "description": "More varied framing and poses from seed to seed on Anima and MOSS-Image, with four presets, custom strength and X/Y/Z Plot support",
+   "added": "2026-12-26",
+   "tags": [
+    "forge-neo",
+    "script"
+   ],
+   "full_name": "ukr8b3g-cmyk/sd-forge-neo-dave",
+   "github_description": "Forge Neo only | DAVE for Anima and MOSS-Image. Independent fork of sorryhyun/ComfyUI-Anima-DAVE.",
+   "stars": 1,
+   "created_at": "2026-12-19T09:00:20Z",
+   "commit_time": "2026-12-19T09:12:15Z",
+   "default_branch": "master"
+  },
+  {
+   "name": "🟢 Preset Model Matcher",
+   "url": "https://github.com/CoolWind-NightRain/sd-webui-preset-model-matcher",
+   "description": "Shows only the checkpoints, embeddings and ControlNet models that match the current UI Preset, detected from the file header without loading the model. Models it cannot identify are hidden by default (can be changed in Settings). Notices in Chinese",
+   "added": "2026-12-26",
+   "tags": [
+    "forge-neo",
+    "UI related"
+   ],
+   "full_name": "CoolWind-NightRain/sd-webui-preset-model-matcher",
+   "github_description": "一款适用于 Stable Diffusion WebUI Forge Neo 的扩展，可根据所选的 UI 预设（UI Preset）动态筛选 Checkpoint 和 LoRA 模型。A Stable Diffusion WebUI Forge Neo extension that dynamically filters Checkpoints and LoRAs based on the selected UI Preset.",
+   "stars": 0,
+   "created_at": "2026-11-19T19:52:27Z",
+   "commit_time": "2026-12-12T20:04:55Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Prompt Studio Local Deployment",
+   "url": "https://github.com/CoolWind-NightRain/sd-webui-prompt-studio-local-deployment",
+   "description": "Offline translation for Prompt Studio Neo and Prompt All In One NEO: adds models that run on your PC (OPUS-MT, NLLB-200, mBART-50, M2M-100, Hunyuan MT or your own GGUF) to their translation list. Models are downloaded separately from its tab. Interface in Chinese",
+   "added": "2026-12-26",
+   "tags": [
+    "forge-neo",
+    "prompting",
+    "tab"
+   ],
+   "full_name": "CoolWind-NightRain/sd-webui-prompt-studio-local-deployment",
+   "github_description": "为 sd-webui-prompt-studio / prompt-all-in-one 提供本地离线翻译接口：mBART-50 / NLLB-200 / M2M-100 / OPUS-MT / 腾讯 Hy-MT2·Hy-MT3 / 任意本地 GGUF，不改对方文件、对方升级不失效。",
+   "stars": 0,
+   "created_at": "2026-12-12T06:14:34Z",
+   "commit_time": "2026-12-12T06:14:52Z",
+   "default_branch": "main"
   }
  ]
 }
