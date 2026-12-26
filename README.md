@@ -4,8 +4,8 @@
 
 [![Forge Neo](https://img.shields.io/badge/Forge-Neo-blue)](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)
 [![Default index](https://img.shields.io/badge/Forge_Neo-default_index-success)](https://github.com/Haoming02/sd-webui-forge-classic/commit/e67193d9)
-[![Entries](https://img.shields.io/badge/Entries-483-brightgreen)](index.json)
-[![Forge Neo tagged](https://img.shields.io/badge/Forge_Neo_tagged-165-informational)](index.json)
+[![Entries](https://img.shields.io/badge/Entries-484-brightgreen)](index.json)
+[![Forge Neo tagged](https://img.shields.io/badge/Forge_Neo_tagged-166-informational)](index.json)
 [![reForge tagged](https://img.shields.io/badge/reForge_tagged-32-informational)](index.json)
 
 > **The default extension index of [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**
@@ -53,7 +53,7 @@ Made an extension that runs on Forge Neo, or found one missing? [Open an issue](
 
 ## The Forge Neo list
 
-All 165 Forge Neo extensions, with what each one does, are on the **[wiki](https://github.com/eduardoabreu81/forge-neo-extensions/wiki)**, sorted by topic:
+All 166 Forge Neo extensions, with what each one does, are on the **[wiki](https://github.com/eduardoabreu81/forge-neo-extensions/wiki)**, sorted by topic:
 
 | Topic | Extensions |
 | --- | :---: |
@@ -63,7 +63,7 @@ All 165 Forge Neo extensions, with what each one does, are on the **[wiki](https
 | 📦 [Models: Merge, Convert & Download](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Models-Merge-Convert-and-Download) | 14 |
 | 🚀 [Model Engines](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Model-Engines) | 15 |
 | 🎭 [Detailing, Inpainting & Faces](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Detailing-Inpainting-and-Faces) | 11 |
-| ✨ [Upscale, Color & Finishing](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Upscale-Color-and-Finishing) | 12 |
+| ✨ [Upscale, Color & Finishing](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Upscale-Color-and-Finishing) | 13 |
 | 🖼️ [Composition, Reference & Editing](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/Composition-Reference-and-Editing) | 13 |
 | 🧩 [LoRA & Training](https://github.com/eduardoabreu81/forge-neo-extensions/wiki/LoRA-and-Training) | 6 |
 

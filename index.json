@@ -8079,6 +8079,23 @@
    "created_at": "2026-12-12T06:14:34Z",
    "commit_time": "2026-12-12T06:14:52Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Kandinsky ImageSR and SeedVR2",
+   "url": "https://github.com/AMGarkin/sd-forge-neo-imagesr",
+   "description": "Two upscalers for still images in txt2img, img2img and Extras, each with its own panel: Kandinsky ImageSR 2.0 and SeedVR2, at 1×, 2×, 4× or a custom size, with color correction. Needs an NVIDIA GPU with bfloat16",
+   "added": "2026-12-26",
+   "tags": [
+    "forge-neo",
+    "manipulations",
+    "extras"
+   ],
+   "full_name": "AMGarkin/sd-forge-neo-imagesr",
+   "github_description": "Kandinsky ImageSR 2.0 and SeedVR2 for SD WebUI Forge Neo",
+   "stars": 0,
+   "created_at": "2026-12-26T17:23:54Z",
+   "commit_time": "2026-12-26T17:58:32Z",
+   "default_branch": "main"
   }
  ]
 }

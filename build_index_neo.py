@@ -220,6 +220,7 @@ NEO_ADDITIONS = {
     "ukr8b3g-cmyk/sd-forge-neo-dave": ("DAVE for Forge Neo", ["script"]),
     "CoolWind-NightRain/sd-webui-preset-model-matcher": ("Preset Model Matcher", ["UI related"]),
     "CoolWind-NightRain/sd-webui-prompt-studio-local-deployment": ("Prompt Studio Local Deployment", ["prompting", "tab"]),
+    "AMGarkin/sd-forge-neo-imagesr": ("Kandinsky ImageSR and SeedVR2", ["manipulations", "extras"]),
 }
 
 
