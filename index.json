@@ -8096,6 +8096,22 @@
    "created_at": "2026-12-26T17:23:54Z",
    "commit_time": "2026-12-26T17:58:32Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Iris 360 for Forge",
+   "url": "https://github.com/eduardoabreu81/iris-360-forge",
+   "description": "Iris 360 for Forge Neo: seamless 360° panoramas from a prompt with SperidLabs' Fast and Dev models, and a 360° viewer to look around inside them",
+   "added": "2026-12-27",
+   "tags": [
+    "forge-neo",
+    "models"
+   ],
+   "full_name": "eduardoabreu81/iris-360-forge",
+   "github_description": "Iris 360 for Forge Neo: seamless 360° panoramas from a prompt, with a built-in 360° viewer",
+   "stars": 0,
+   "created_at": "2026-12-27T01:57:35Z",
+   "commit_time": "2026-12-27T03:04:31Z",
+   "default_branch": "main"
   }
  ]
 }

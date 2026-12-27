@@ -171,6 +171,7 @@ NEO_ADDITIONS = {
     "bluelovers/sd-webui-agent-scheduler": ("Agent Scheduler (bluelovers)", ["tab"]),
     "bluelovers/Config-Presets": ("Config Presets (bluelovers)", ["UI related"]),
     "eduardoabreu81/iris-z-forge-neo": ("Iris-Z for Forge Neo", ["models"]),
+    "eduardoabreu81/iris-360-forge": ("Iris 360 for Forge", ["models"]),
     "eduardoabreu81/flux3-image-forge-neo": ("FLUX 3 Image for Forge Neo", ["models"]),
     "eduardoabreu81/ltx-video-forge-neo": ("LTX Video for Forge Neo", ["models"]),
     "eduardoabreu81/pan2-forge-neo": ("PAN 2 for Forge Neo", ["models"]),
