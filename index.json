@@ -8112,6 +8112,22 @@
    "created_at": "2026-12-27T01:57:35Z",
    "commit_time": "2026-12-27T03:04:31Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 ControlNet Plus",
+   "url": "https://github.com/eduardoabreu81/sd-forge-controlnet-plus",
+   "description": "ControlNets for Qwen-Image 2.1, Z-Image, MOSS-Image and Krea 2 in Forge Neo's own ControlNet units: pose, depth, canny, lineart and more, with inpainting on Qwen-Image 2.1 and Z-Image",
+   "added": "2026-12-29",
+   "tags": [
+    "forge-neo",
+    "manipulations"
+   ],
+   "full_name": "eduardoabreu81/sd-forge-controlnet-plus",
+   "github_description": "ControlNets of newer models in Forge Neo's own ControlNet units: Qwen-Image 2.1, Z-Image, MOSS-Image and Krea 2 - pose, depth, canny, lineart, inpainting and more",
+   "stars": 0,
+   "created_at": "2026-12-29T19:32:27Z",
+   "commit_time": "2026-12-29T20:32:19Z",
+   "default_branch": "main"
   }
  ]
 }
