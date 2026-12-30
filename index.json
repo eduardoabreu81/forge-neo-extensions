@@ -8145,6 +8145,136 @@
    "created_at": "2026-12-30T03:03:05Z",
    "commit_time": "2026-12-30T03:09:40Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Exact Filename",
+   "url": "https://github.com/Guyanonymous-x/guyanonymous_exact_filename_sdwebui_extension",
+   "description": "Adds --filename to the built-in Prompts from File or Textbox script, so each line of the list names its own image. A name already taken gets -1, -2 and so on, so nothing is overwritten",
+   "added": "2026-12-30",
+   "tags": [
+    "forge-neo",
+    "script",
+    "prompting"
+   ],
+   "full_name": "Guyanonymous-x/guyanonymous_exact_filename_sdwebui_extension",
+   "github_description": "Forge Neo extension: adds --filename to Prompts from file or textbox, so each line names its own image and nothing is overwritten",
+   "stars": 0,
+   "created_at": "2026-12-27T23:43:36Z",
+   "commit_time": "2026-12-27T23:43:29Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Prompt Sets",
+   "url": "https://github.com/Merueru/forge-prompt-sets",
+   "description": "A Prompt Sets tab in Extra Networks: save prompts, with an optional negative prompt, as cards with folders, search and a preview picture, and click a card to add or remove its text",
+   "added": "2026-12-30",
+   "tags": [
+    "forge-neo",
+    "prompting",
+    "UI related"
+   ],
+   "full_name": "Merueru/forge-prompt-sets",
+   "github_description": "Save and reuse prompt sets",
+   "stars": 0,
+   "created_at": "2026-06-14T07:25:15Z",
+   "commit_time": "2026-09-17T19:28:10Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Simple Queue",
+   "url": "https://github.com/Merueru/forge-simple-queue",
+   "description": "A Queue button next to Generate for txt2img and img2img jobs: reorder, pause, edit, repeat, save and restore them, with history and a time estimate. The queue is kept on disk so it can be recovered",
+   "added": "2026-12-30",
+   "tags": [
+    "forge-neo",
+    "UI related"
+   ],
+   "full_name": "Merueru/forge-simple-queue",
+   "github_description": "A queue manager for Stable Diffusion WebUI Forge / Forge Neo.",
+   "stars": 2,
+   "created_at": "2026-06-13T16:54:23Z",
+   "commit_time": "2026-12-29T10:22:21Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Better Cards",
+   "url": "https://github.com/Merueru/forge-better-cards",
+   "description": "Several sets of activation text, negative prompt, notes and pictures for each Extra Networks card, folder filters and an image viewer. Its editor also has a button that permanently deletes the LoRA file from disk, after a confirmation",
+   "added": "2026-12-30",
+   "tags": [
+    "forge-neo",
+    "UI related"
+   ],
+   "full_name": "Merueru/forge-better-cards",
+   "github_description": "Extra Networks extension for per-card sets, local images, and a small card editor.",
+   "stars": 1,
+   "created_at": "2026-06-13T17:44:38Z",
+   "commit_time": "2026-10-12T16:42:01Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Model Compat Badges",
+   "url": "https://github.com/Merueru/forge-model-compat-badges",
+   "description": "Badges with the model family on checkpoint and LoRA cards, colored by how well each one matches the current checkpoint. Click a badge to correct a wrong guess",
+   "added": "2026-12-30",
+   "tags": [
+    "forge-neo",
+    "UI related"
+   ],
+   "full_name": "Merueru/forge-model-compat-badges",
+   "github_description": "Shows model-family badges on Extra Networks cards and compares them with the current checkpoint.",
+   "stars": 0,
+   "created_at": "2026-06-13T18:31:56Z",
+   "commit_time": "2026-12-29T10:21:19Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Card Favorites",
+   "url": "https://github.com/Merueru/forge-card-favorites",
+   "description": "A heart on each Extra Networks card and a button that shows only your favorites. The list is saved in the extension's folder, so every browser sees the same one",
+   "added": "2026-12-30",
+   "tags": [
+    "forge-neo",
+    "UI related"
+   ],
+   "full_name": "Merueru/forge-card-favorites",
+   "github_description": "A small Stable Diffusion WebUI Forge extension that adds favorite support to LoRA cards",
+   "stars": 0,
+   "created_at": "2026-05-18T19:10:18Z",
+   "commit_time": "2026-08-24T19:43:43Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge NSFW Card Blur",
+   "url": "https://github.com/Merueru/forge-nsfw-card-blur",
+   "description": "Blurs or hides the thumbnails of the Extra Networks cards you mark. It does not analyze pictures or change what you generate. Based on CurtisDS's extension",
+   "added": "2026-12-30",
+   "tags": [
+    "forge-neo",
+    "UI related"
+   ],
+   "full_name": "Merueru/forge-nsfw-card-blur",
+   "github_description": "A small Stable Diffusion WebUI Forge / A1111 Extra Networks extension for blurring or hiding selected card thumbnails.",
+   "stars": 0,
+   "created_at": "2026-05-20T18:18:49Z",
+   "commit_time": "2026-05-29T16:48:14Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Random Card Sort",
+   "url": "https://github.com/Merueru/forge-random-card-sort",
+   "description": "A button that shuffles the Extra Networks cards on screen, without touching any file",
+   "added": "2026-12-30",
+   "tags": [
+    "forge-neo",
+    "UI related"
+   ],
+   "full_name": "Merueru/forge-random-card-sort",
+   "github_description": "Small JavaScript-only extension for Stable Diffusion WebUI Forge that adds a button to shuffle Extra Networks cards in the browser.",
+   "stars": 0,
+   "created_at": "2026-05-18T19:27:04Z",
+   "commit_time": "2026-08-11T18:04:18Z",
+   "default_branch": "main"
   }
  ]
 }

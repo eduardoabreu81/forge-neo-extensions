@@ -224,6 +224,14 @@ NEO_ADDITIONS = {
     "CoolWind-NightRain/sd-webui-preset-model-matcher": ("Preset Model Matcher", ["UI related"]),
     "CoolWind-NightRain/sd-webui-prompt-studio-local-deployment": ("Prompt Studio Local Deployment", ["prompting", "tab"]),
     "AMGarkin/sd-forge-neo-imagesr": ("Kandinsky ImageSR and SeedVR2", ["manipulations", "extras"]),
+    "Guyanonymous-x/guyanonymous_exact_filename_sdwebui_extension": ("Exact Filename", ["script", "prompting"]),
+    "Merueru/forge-prompt-sets": ("Forge Prompt Sets", ["prompting", "UI related"]),
+    "Merueru/forge-simple-queue": ("Forge Simple Queue", ["UI related"]),
+    "Merueru/forge-better-cards": ("Forge Better Cards", ["UI related"]),
+    "Merueru/forge-model-compat-badges": ("Forge Model Compat Badges", ["UI related"]),
+    "Merueru/forge-card-favorites": ("Forge Card Favorites", ["UI related"]),
+    "Merueru/forge-nsfw-card-blur": ("Forge NSFW Card Blur", ["UI related"]),
+    "Merueru/forge-random-card-sort": ("Forge Random Card Sort", ["UI related"]),
 }
 
 
