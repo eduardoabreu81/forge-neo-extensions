@@ -8275,6 +8275,22 @@
    "created_at": "2026-05-18T19:27:04Z",
    "commit_time": "2026-08-11T18:04:18Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 MAGI-2 for Forge Neo",
+   "url": "https://github.com/eduardoabreu81/magi2-forge-neo",
+   "description": "Sand AI's MAGI-2 for Forge Neo: videos of up to 30 seconds with stereo sound, from text or from a picture, with reference images, videos and voices, a refiner to 1920x1088 and LoRAs. Non-commercial license",
+   "added": "2026-12-30",
+   "tags": [
+    "forge-neo",
+    "models"
+   ],
+   "full_name": "eduardoabreu81/magi2-forge-neo",
+   "github_description": "Generate videos with stereo sound with Sand AI's MAGI-2 in Forge Neo: text or image to video, references, refiner and LoRAs. Non-commercial license.",
+   "stars": 0,
+   "created_at": "2026-12-30T21:52:40Z",
+   "commit_time": "2026-12-30T22:06:48Z",
+   "default_branch": "main"
   }
  ]
 }
