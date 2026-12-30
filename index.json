@@ -8128,6 +8128,23 @@
    "created_at": "2026-12-29T19:32:27Z",
    "commit_time": "2026-12-29T20:32:19Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Music for Forge Neo",
+   "url": "https://github.com/eduardoabreu81/sd-forge-music-neo",
+   "description": "A Music tab for Forge Neo: songs from a style and lyrics with ACE-Step 1.5, YuE2, ACE Music v1 Flash and MiniMax Music 3, plus LoRAs, covers and editable scores",
+   "added": "2026-12-30",
+   "tags": [
+    "forge-neo",
+    "models",
+    "tab"
+   ],
+   "full_name": "eduardoabreu81/sd-forge-music-neo",
+   "github_description": "Music tab for Forge Neo: ACE-Step 1.5, YuE2, ACE Music v1 Flash and MiniMax Music 3, with LoRAs, covers and editable scores",
+   "stars": 0,
+   "created_at": "2026-12-30T03:03:05Z",
+   "commit_time": "2026-12-30T03:09:40Z",
+   "default_branch": "main"
   }
  ]
 }
