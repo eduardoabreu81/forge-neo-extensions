@@ -234,10 +234,19 @@ NEO_ADDITIONS = {
     "Merueru/forge-card-favorites": ("Forge Card Favorites", ["UI related"]),
     "Merueru/forge-nsfw-card-blur": ("Forge NSFW Card Blur", ["UI related"]),
     "Merueru/forge-random-card-sort": ("Forge Random Card Sort", ["UI related"]),
+    "ValentynTulub/forge-neo-afterburner": ("Forge Neo Afterburner", ["script", "UI related"]),
+    "ValentynTulub/sd-webui-fogre-neo-memory-release": ("Memory Release", ["UI related", "tab", "script"]),
 }
 
 
 NEO_DESCRIPTION_OVERRIDES = {
+    "ValentynTulub/forge-neo-afterburner": (
+        "Lowers the GPU power or temperature limit, or switches saved MSI Afterburner profiles, during generation on Windows, "
+        "and restores it afterwards. Off by default, and MSI Afterburner has to be running."
+    ),
+    "ValentynTulub/sd-webui-fogre-neo-memory-release": (
+        "Unloads models from VRAM on demand without closing Forge Neo. Includes a free VRAM readout and optional cache cleanup after generation."
+    ),
     "Eyn-C/sd-forge-llama-killer": (
         "Frees VRAM and system RAM held by Ollama and local llama.cpp servers before Forge Neo generation. "
         "Tries to unload models first, but can stop busy runners or standalone servers."

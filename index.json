@@ -8291,6 +8291,41 @@
    "created_at": "2026-12-30T21:52:40Z",
    "commit_time": "2026-12-30T22:06:48Z",
    "default_branch": "main"
+  },
+  {
+   "name": "🟢 Forge Neo Afterburner",
+   "url": "https://github.com/ValentynTulub/forge-neo-afterburner",
+   "description": "Lowers the GPU power or temperature limit, or switches saved MSI Afterburner profiles, during generation on Windows, and restores it afterwards. Off by default, and MSI Afterburner has to be running.",
+   "added": "2027-01-01",
+   "tags": [
+    "forge-neo",
+    "script",
+    "UI related"
+   ],
+   "full_name": "ValentynTulub/forge-neo-afterburner",
+   "github_description": "Switch MSI Afterburner profiles during image generation in Stable Diffusion WebUI Forge Neo on Windows.",
+   "stars": 0,
+   "created_at": "2026-12-30T18:42:46Z",
+   "commit_time": "2027-01-01T06:31:56Z",
+   "default_branch": "main"
+  },
+  {
+   "name": "🟢 Memory Release",
+   "url": "https://github.com/ValentynTulub/sd-webui-fogre-neo-memory-release",
+   "description": "Unloads models from VRAM on demand without closing Forge Neo. Includes a free VRAM readout and optional cache cleanup after generation.",
+   "added": "2027-01-01",
+   "tags": [
+    "forge-neo",
+    "UI related",
+    "tab",
+    "script"
+   ],
+   "full_name": "ValentynTulub/sd-webui-fogre-neo-memory-release",
+   "github_description": "An Extension for Stable Diffusion WebUI Forge Neo that releases the memory on demand",
+   "stars": 0,
+   "created_at": "2026-07-06T04:14:19Z",
+   "commit_time": "2026-12-31T08:49:36Z",
+   "default_branch": "main"
   }
  ]
 }
